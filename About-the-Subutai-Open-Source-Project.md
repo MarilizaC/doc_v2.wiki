@@ -6,7 +6,7 @@ In 2013, OptDyn was founded to start the Subutai open source project, which aime
 The Subutai software and Subutai Router hardware are both 100% free and open, both being licensed under the business friendly Apache Software License v2.0.
 
 Find out the various ways of getting involved with the project:
-* [Contribute to the Subutai Cloud](ContributeToSubutaiCloud) 
+* [Contribute to the Subutai Cloud](###ContributeToSubutaiCloud)
 
 - <a href="ContributeToSubutaiCloud">Contribute to the Subutai Cloud</a>
 - <a href="EarnGoodWill">Earn GoodWill</a>

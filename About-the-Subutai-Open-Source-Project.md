@@ -41,7 +41,9 @@ Take a look at this diagram for an overview of the various ways of earning GoodW
 
 <a id="JoinCommunity"><h4> Join the Community </h4></a>
 Join our social media channels to get updates on the latest release, news, and activities:  
-\* [Twitter](https://twitter.com/Subutai_KHAN)
-\* [Reddit](https://www.reddit.com/r/SubutaiKHAN/)
-\* [LinkedIn](https://www.linkedin.com/company/subutai-social-cloud/)
-\* [Facebook](https://www.facebook.com/SubutaiKHAN/)
+<p align="left">
+ * <a href="https://twitter.com/Subutai_KHAN"> Twitter</a>
+ * <a href="https://www.reddit.com/r/SubutaiKHAN/"> Reddit</a>
+ * <a href="https://www.linkedin.com/company/subutai-social-cloud/"> LinkedIn</a>
+ * <a href="https://www.facebook.com/SubutaiKHAN/"> Facebook</a> *
+</p>

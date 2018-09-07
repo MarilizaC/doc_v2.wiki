@@ -22,19 +22,16 @@ Here you can find the instructions and guidelines on installing, running, and ma
   <table> 
   <tr align="center" valign="top">
     <td><b>Using PeerOS</b> 
-     <p></br><img src="https://github.com/MarilizaC/doc-files/blob/master/icon_peerOS.png"></img>
-     <br>Open source, container-based peer-to-peer (P2P) cloud and Internet of Things (IoT) software
-     </p>
+     <p><br><img src="https://github.com/MarilizaC/doc-files/blob/master/icon_peerOS.png"></img> </p>
+     Open source, container-based peer-to-peer (P2P) cloud and Internet of Things (IoT) software
     </td>
     <td><b>Using Bazaar</b>
-     <p></br><img src="https://github.com/MarilizaC/doc-files/blob/master/icon_bazaar.png"></img> 
-     <br>Global marketplace to </br> buy/sell/exchange/barter </br> computing resources and applications online
-     </p>
+     <p><br><img src="https://github.com/MarilizaC/doc-files/blob/master/icon_bazaar.png"></img></p> 
+     Global marketplace to buy/sell/exchange/barter computing resources and applications online
     </td>
     <td><b>Using the Blockchain Router</b>
-      <p><img src="https://github.com/MarilizaC/doc-files/blob/master/icon_brouter.png"></img> 
-      <br>Broadband cloud router and </br> open hardware IoT gateway </br> that serves as a plug-and-play cryptocurrency wallet and mining device
-      </p>
+     <p><br><img src="https://github.com/MarilizaC/doc-files/blob/master/icon_brouter.png"></img></p> 
+     Broadband cloud router and </br> open hardware IoT gateway </br> that serves as a plug-and-play cryptocurrency wallet and mining device
     </td>  
   </tr>
   </table>

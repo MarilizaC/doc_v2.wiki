@@ -1,8 +1,8 @@
 #### [Home](https://github.com/MarilizaC/doc_v2/wiki)  
 
 #### [Introduction](https://github.com/MarilizaC/doc_v2/wiki/Introduction)  
-* [About this Documentation](https://github.com/MarilizaC/doc_v2/wiki/About-the-Subutai-Open-Source-Project)
-* About the Subutai Open Source Project
+* [About this Documentation](https://github.com/MarilizaC/doc_v2/wiki/Introduction#about-this-subutai-documentation)
+* [About the Subutai Open Source Project](https://github.com/MarilizaC/doc_v2/wiki/About-the-Subutai-Open-Source-Project)
 * About the Subutai Platform   
 
 #### Working with Subutai

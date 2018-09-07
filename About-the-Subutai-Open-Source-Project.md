@@ -1,11 +1,10 @@
 ## About the Subutai Open Source Project
-In 2013, OptDyn was founded to start the Subutai open source project, which aimed at creating a peer-to-peer (P2P) cloud and fog computing platform called Subutai. What followed were software and hardware products built to improve and enhance the Subutai ecosystem. For details about the project, see <https://docs.subutai.io/About.html#subutai-the-open-source-project>
+In 2013, OptDyn was founded to start the Subutai open source project, which aimed at creating a peer-to-peer (P2P) cloud and fog computing platform called Subutai. What followed were software and hardware products built to improve and enhance the Subutai ecosystem. For details about the project, see (<https://docs.subutai.io/About.html#subutai-the-open-source-project>)
 
 <Timeline graph here>
 
 The Subutai software and Subutai Router hardware are both 100% free and open, both being licensed under the business friendly Apache Software License v2.0.
 
-Find out the various ways of getting involved with the project:
 Find out the various ways of getting involved with the project:
 - <a href="ContributeToSubutaiCloud">Contribute to the Subutai Cloud</a>
 - <a href="EarnGoodWill">Earn GoodWill</a>

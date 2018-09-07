@@ -11,7 +11,7 @@
   * Get Support
 
 ## About this Subutai Documentation
-<p align="center"><i>Welcome! This is the user documentation for Subutai, </br> the world’s first intelligent P2P cloud computing platform.</i></p>
+_Welcome! This is the user documentation for Subutai, the world’s first intelligent P2P cloud computing platform._
 
 Here you can find the instructions and guidelines on installing, running, and making the best possible use of the Subutai products and components.
 
@@ -27,7 +27,7 @@ Here you can find the instructions and guidelines on installing, running, and ma
     </td>
     <td><b>Using Bazaar</b>
      <p></br><img src="https://github.com/MarilizaC/doc-files/blob/master/icon_bazaar.png"></img> 
-     </br>Marketplace to </br> buy/sell/exchange/barter </br> computing resources </br> and applications online
+     </br>Global marketplace to </br> buy/sell/exchange/barter </br> computing resources </br> and applications online
      </p>
     </td>
     <td><b>Using the Blockchain Router</b>

@@ -36,6 +36,8 @@ For developers, a Blueprint is a simple JSON based templating format. Use bluepr
 ### <a name="Earn-GoodWill"></a> Earn GoodWill
 Take a look at this diagram for an overview of the various ways of earning GoodWill. 
 
+![Earning GoodWill](https://github.com/MarilizaC/icons/blob/master/earning%20goodwill-01.jpg)
+
 <insert Earning GW infog> For more details, see [Helping Spread GoodWill](https://subutai.io/subutai-foss.html).
 
 ### <a name="Join-Community"></a> Join the Community

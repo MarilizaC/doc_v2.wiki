@@ -14,7 +14,7 @@ Subutai is:
 * _Open Source_: cutting-edge technology; cost, flexibility, security, and community benefits
 * _Cost-effective_: broker perpetually shops around for best price per performance
 
-Quick facts and details that give you an idea of what the Subutai platform is all about:
+The following topics contain quick facts and details to give you an idea of what the Subutai platform is all about:
 * **Glossary**
 * **FAQs**
 * **Subutai Use Cases**

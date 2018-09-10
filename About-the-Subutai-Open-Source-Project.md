@@ -19,7 +19,7 @@ For renters or users, you can increase your computing power, choose from the ava
 
 **Give feedback.** We welcome your feedback! Tell us how we can improve the user experience for everyone. Your helpful feedback, suggestions, and comments are extremely valuable to us.  
 
-<img align="left" src="https://github.com/MarilizaC/doc-files/blob/master/subutai_globe.png"> Plus, we want to light up that globe at [Subutai Bazaar](https://bazaar.subutai.io/login). With peers all around the world, the power of the P2P cloud community increases. </p> 
+<img align="left" src="https://github.com/MarilizaC/doc-files/blob/master/subutai_globe.png" /> Plus, we want to light up that globe at [Subutai Bazaar](https://bazaar.subutai.io/login). With peers all around the world, the power of the P2P cloud community increases. </p> 
 
 Connect with us on [Subutai Slack](https://slack.subutai.io) to contribute or discuss your ideas.
 
@@ -36,11 +36,17 @@ For developers, a Blueprint is a simple JSON based templating format. Use bluepr
 ### <a name="Earn-GoodWill"></a> Earn GoodWill
 Take a look at this diagram for an overview of the various ways of earning GoodWill. 
 
-<img src="https://github.com/MarilizaC/icons/blob/master/earning%20goodwill-01.jpg" width="650"/>
+<img src="https://github.com/MarilizaC/icons/blob/master/earning%20goodwill-01.jpg" width="600" />   
+ 
+   * Set up a peer to sell idle resources for GoodWill
+   * Mine for GoodWill
+   * Collect GoodWill for rewards and bounties
+   * Exchange KHAN for GoodWill
+   * Earn interest in GoodWill by escrowing KHAN
 
-For more details, see [Helping Spread GoodWill](https://subutai.io/subutai-foss.html).
+For more details, see [Helping Spread GoodWill](https://subutai.io/subutai-foss.html).  
 
-### <a name="Join-Community"></a> Join the Community
+### <a name="Join-Community"></a> Join the Community  
 Join our social media channels to get updates on the latest release, news, and activities:  
 <p align="left">
  * <a href="https://twitter.com/Subutai_KHAN"> Twitter</a>

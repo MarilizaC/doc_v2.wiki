@@ -1,20 +1,21 @@
 ## About the Subutai Platform
+
+<p align="middle"><i>Subutai&trade; : the world’s first intelligent <br> Peer-to-Peer (P2P) Cloud Computing platform
+</i></p> 
+
+Subutai is:
+* _Intelligent_: uses machine learning and predictive analytics for adaptive clouds
+* _Simple_: users don’t have to be IT professionals to install and use cloud applications
+* _Self-managing_: cloud applications manage themselves without requiring IT staff
+* _Secure_: detects and prevents against malware and intrusion from hackers
+* _Eco-friendly_: router uses 1,083% less energy over GPU-based mining devices
+* _Revenue-generating_: users mine tokens and sell computing resources for tokens
+* _Turnkey_: enter the cryptocurrency economy with a plug-n-play mining router
+* _Open Source_: cutting-edge technology; cost, flexibility, security, and community benefits
+* _Cost-effective_: broker perpetually shops around for best price per performance
+
+Quick facts and details that give you an idea of what the Subutai platform is all about:
 * **Glossary**
 * **FAQs**
 * **Subutai Use Cases**
 * **Get Support**
-
-### Glossary
-
-|Term|Description|
-|:---|:----------|
-|**Bazaar**| Bazaar Subutai’s online marketplace to buy/sell/exchange/barter devices, cloud applications, and idle computer resources.|
-|**Blockchain Router**| Subutai’s power-efficient “green” broadband Cloud router and open hardware IoT gateway that serves as a plug-and-play cryptocurrency wallet and mining device.|
-|**Blueprints**| A single, standardized format to specify general instructions for installing, updating and maintaining P2P distributed cloud applications.|
-|**CaaS**| Container-as-a-Service: a cloud service model that allows users to manage and deploy containers, applications, and clusters through container-based virtualization.|
-|**Container**| A lightweight Linux Container host within the virtual private cloud (a building block of an environment).|
-|**Control Center**| A desktop application to manage your GoodWill balance, environments, containers, Peers, etc.|
-|**Environment**|  A logically grouped set of containers distributed across one or multiple Peers that share the same network (they belong to the same p2p swarm). An Environment is owned by the user who created it, and can be distributed to multiple Resource Hosts on the same LAN in a single Peer or across multiple Peers over the WAN.
-|**Edge**| Pertains to the outer periphery of the Internet away from it’s center. Residential users and devices, the things composing the IoT, reside on the edge of the Internet where usually but not always the throughput, and availability of the network suffers.
-
-

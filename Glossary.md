@@ -15,7 +15,7 @@
 |**IaaS**| Infrastructure as a Service: a form of cloud computing that provides virtualized computing resources over the Internet.|
 |**KHAN™**| The Ethereum blockchain-based reserve currency and staking token that is the default and ubiquitous currency across the Subutai Platform. To know more, see [KHAN](https://subutai.io/khan.html).|
 |**LXC**| [Linux Containers](https://linuxcontainers.org/lxc/introduction/): operating system-level capabilities and isolation to run multiple Linux systems on one control host. We use Linux containers as basic building blocks for Subutai environments.|
-|**P2P private network**| An n-way virtual private network that forms the networking backbone network of a network cloud environment.|
+|**P2P private network**| An n-way virtual private network that forms the networking backbone of a cloud environment.|
 |**PaaS**| PPlatform as a Service: a cloud computing model that abstracts away    the details of infrastructure and only provides an application programming interface for developers to build applications and services over the Internet.|
 |**Peer**| A single Subutai node with management services (the Management Container Host) and one or more local resource hosts that contribute resources to be offered to P2P cloud services. All resource hosts of a peer must be on the same LAN.|
 |**PeerOS**| Subutai’s open source, container-based P2P Cloud and IoT software and firmware. For more information, see [PeerOS](https://subutai.io/peer-os.html) or <Using PeerOS>.|

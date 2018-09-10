@@ -42,7 +42,7 @@ Here you can find the instructions and guidelines on installing, running, and ma
  Aside from the products, learn about the software components that enable easy integration, management, and access to Subutai’s features. 
 
     <table> 
-     <tr>
+     <tr valign="top">
       <td width="50%"><b>E2E Plugin</b>
       <br>Facilitates working with peers by handling PGP key generation and management of PGP-based authentication and 
       encryption. Learn more. 
@@ -51,7 +51,7 @@ Here you can find the instructions and guidelines on installing, running, and ma
       <br>Convenient desktop application for setting up peers, components, and environments, with seamless Bazaar and P2P 
       Daemon integration. Learn more. 
       </td> 
-     <tr>
+     <tr valign="top">
       <td width="50%"><b>P2P Daemon</b>
       <br>Program that runs in the background to handle intra-environment  connectivity and communication between 
       containers, primarily enabling peers to join the swarm. Learn more.

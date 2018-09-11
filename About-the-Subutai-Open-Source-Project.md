@@ -52,5 +52,6 @@ Join our social media channels to get updates on the latest release, news, and a
  * <a href="https://twitter.com/Subutai_KHAN"> Twitter</a>
  * <a href="https://www.reddit.com/r/SubutaiKHAN/"> Reddit</a>
  * <a href="https://www.linkedin.com/company/subutai-social-cloud/"> LinkedIn</a>
- * <a href="https://www.facebook.com/SubutaiKHAN/"> Facebook</a> *
+ * <a href="https://www.facebook.com/SubutaiKHAN/"> Facebook</a> 
+ * <a href="https://t.me/SubutaiKHAN">Telegram</a>
 </p>

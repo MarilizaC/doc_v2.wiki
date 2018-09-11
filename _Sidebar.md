@@ -6,14 +6,14 @@
 <details><summary><a href="https://github.com/MarilizaC/doc_v2/wiki/About-the-Subutai-Open-Source-Project">About the Subutai Open Source Project</a>
 </summary>  
 </details>
-<details><summary><a href="https://github.com/MarilizaC/doc_v2/wiki/About-the-Subutai-Platform">About the Subutai Platform</a></summary><blockquote>     
+<details><summary><a href="https://github.com/MarilizaC/doc_v2/wiki/About-the-Subutai-Platform">About the Subutai Platform</a></summary>    
     
-   [Glossary](https://github.com/MarilizaC/doc_v2/wiki/Glossary)     
-   [FAQs](https://)  
-   [Use Cases](https://)  
-   [Get Support](https://)  
+ * [Glossary](https://github.com/MarilizaC/doc_v2/wiki/Glossary)     
+ * [FAQs](https://)  
+ * [Use Cases](https://)  
+ * [Get Support](https://)  
 
-</blockquote></details> 
+</details> 
  
 
 #### Working with Subutai

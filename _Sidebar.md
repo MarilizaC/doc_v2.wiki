@@ -2,8 +2,16 @@
 
 #### [Introduction](https://github.com/MarilizaC/doc_v2/wiki/Introduction)  
 * [About this Documentation](https://github.com/MarilizaC/doc_v2/wiki/Introduction#about-this-subutai-documentation)
-* [About the Subutai Open Source Project](https://github.com/MarilizaC/doc_v2/wiki/About-the-Subutai-Open-Source-Project)
-* [About the Subutai Platform](https://github.com/MarilizaC/doc_v2/wiki/About-the-Subutai-Platform)   
+* [About the Subutai Open Source Project](https://github.com/MarilizaC/doc_v2/wiki/About-the-Subutai-Open-Source-Project)  
+* <details><summary><a href="https://github.com/MarilizaC/doc_v2/wiki/About-the-Subutai-Platform">About the Subutai Platform</a></summary><blockquote>     
+    
+   [Glossary](https://github.com/MarilizaC/doc_v2/wiki/Glossary)     
+   [FAQs](https://)  
+   [Use Cases](https://)  
+   [Get Support](https://)  
+
+</blockquote></details> 
+ 
 
 #### Working with Subutai
 * Getting Started

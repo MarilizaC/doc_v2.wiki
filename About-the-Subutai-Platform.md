@@ -14,7 +14,7 @@ Subutai is:
 * _Open Source_: cutting-edge technology; cost, flexibility, security, and community benefits
 * _Cost-effective_: broker perpetually shops around for best price per performance
 
-To find out more, see [Subutai P2P Cloud Platform](https://subutai.io/p2p-cloud-platform.html).
+To find out more, see [Subutai P2P Cloud Platform](https://subutai.io/p2p-cloud-platform.html).   
 The following topics contain quick facts and details to give you an idea of what the Subutai platform is all about:
 * **Glossary**
 * **FAQs**

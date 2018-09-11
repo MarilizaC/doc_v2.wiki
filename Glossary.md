@@ -19,7 +19,7 @@
 |**PaaS**| PPlatform as a Service: a cloud computing model that abstracts away    the details of infrastructure and only provides an application programming interface for developers to build applications and services over the Internet.|
 |**Peer**| A single Subutai node with management services (the Management Container Host) and one or more local resource hosts that contribute resources to be offered to P2P cloud services. All resource hosts of a peer must be on the same LAN.|
 |**PeerOS**| Subutai’s open source, container-based P2P Cloud and IoT software and firmware. For more information, see [PeerOS](https://subutai.io/peer-os.html) or <Using PeerOS>.|
-|**PeerOS Management Host**| The container running within a peer that provides management services and a graphical management console. A single management container can control multiple resource hosts.|
+|**PeerOS Management Host**| The container running within a peer that provides management services and the graphical Management Console. A single management container can control multiple resource hosts.|
 |**PeerOS Management Console**| An application deployed inside the PeerOS Management Host for the purpose of managing a peer’s resource hosts, users, environments, etc.|
 |**Resource Hosts (RHs)**| Servers that provide premises for new containers. It is composed of the resources available in the computer of the peer owner or operator.|
 |**Subutai™**| The world’s first intelligent Peer-to-Peer (P2P) Cloud Computing platform.|

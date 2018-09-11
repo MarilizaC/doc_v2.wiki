@@ -17,5 +17,5 @@ Subutai is:
 The following topics contain quick facts and details to give you an idea of what the Subutai platform is all about:
 * **Glossary**
 * **FAQs**
-* **Subutai Use Cases**
+* **Use Cases**
 * **Get Support**

@@ -21,7 +21,7 @@ Subutai leverages the power of peer economics to enable individual and business 
 ##### _Can Subutai be used as part of a larger system such as OpenStack?_
 Sure. Subutai runs on anything that has resources. OpenStack is a virtualization and IaaS cloud management solution used mostly for private clouds on premises. Subutai can run on the virtual machines that OpenStack manages.
 
-##### _How does Subutai protect me from cyber attacks or viruses?_
+##### _How does Subutai protect me from cyberattacks or viruses?_
 Subutai offers several layers of isolation between your computer and containers it rents out to tenants who use your hardware. Your host machine is protected from the containers of your tenants. Those containers could be infected with malicious software, but they won’t have a chance to jump out of that sandbox. We do various other things to also make sure the root in a container never maps to a privileged user in the host running them.
 
 We’re working on additional enhancements both in hardware and in software to improve security. 

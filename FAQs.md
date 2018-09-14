@@ -3,12 +3,12 @@ Here are answers to frequently asked questions about Subutai, the open source pr
 
 ### General Questions
 
-##### _What is Subutai PeerOS?_
+#### _What is Subutai PeerOS?_
 Subutai is a next generation peer-to-peer (P2P) cloud computing and Internet of Things platform. Subutai peers collaborate and share resources to create secure virtual environments, tying together the shared network and machine resources across peers. Subutai’s cloud software stack is mature (v7.0), easy-to-deploy, proven, and can be immediately applied across countless application areas, both commercially and privately.
 
 To learn more, see [Subutai PeerOS](https://subutai.io/peer-os.html).
 
-##### _Does Subutai have anything to do with cloud storage such as iCloud or Google Cloud?_
+#### _Does Subutai have anything to do with cloud storage such as iCloud or Google Cloud?_
 Short answer: No, for iCloud. Kind of, for Google Cloud.
 
 Google Cloud is not a cloud storage solution, rather it is much more than that as a full Infrastructure-as-a-Service (IaaS) cloud solution. Subutai is also an IaaS cloud solution that allows you to install an entire virtual data center using it with applications and their parts: i.e., a LAMP or RoR stack for example. The difference is that Google Cloud only lets you use their servers and infrastructure for hosting your applications. Your apps run on Google’s data centers and hardware, not your or your preferred peers in your preferred locations. Subutai gives you this and it can even run in Google’s Cloud, if that’s what you want.

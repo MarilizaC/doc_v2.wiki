@@ -15,10 +15,10 @@ Google Cloud is not a cloud storage solution, rather it is much more than that a
 
 iCloud is Apple’s wannabe cloud. It’s very close to a storage solution where you can store Apple application data. However, it has some applications running on it too. It is like a small SaaS on top of a cloud storage solution specifically for Apple’s macOS and iOS platforms.
 
-##### _Is Subutai only for individual home users? Do you have an enterprise edition for businesses?_
+#### _Is Subutai only for individual home users? Do you have an enterprise edition for businesses?_
 Subutai leverages the power of peer economics to enable individual and business users to both buy and sell cloud services. There is no “enterprise” edition of Subutai: the products serve both individuals and businesses. It is easy enough for non-technical professionals, and feature-rich enough for IT professionals and commercial use.
 
-##### _Can Subutai be used as part of a larger system such as OpenStack?_
+#### _Can Subutai be used as part of a larger system such as OpenStack?_
 Sure. Subutai runs on anything that has resources. OpenStack is a virtualization and IaaS cloud management solution used mostly for private clouds on premises. Subutai can run on the virtual machines that OpenStack manages.
 
 ##### _How does Subutai protect me from cyberattacks or viruses?_
@@ -30,23 +30,23 @@ We’re working on additional enhancements both in hardware and in software to i
 * We’re doing research into a hardware Dynamic Information Flow Tracking system that introspects each operation the router’s CPU takes using debugging interfaces with other real time processors and the FPGA.
 * We’re very proud to have implemented a hardware based variant of the Aho-Corasick pattern matching algorithm to use fuzzy hashing to locate viruses in streams coming in and going out of the router.
 
-##### _How is Subutai different from Golem or SONM?_
+#### _How is Subutai different from Golem or SONM?_
 There seems to be some similar blockchain projects, however, Subutai stands alone with regard to its function, architectural robustness, and ecosystem readiness.
 
 Subutai stands out as an adaptive infrastructure cloud across peer resources using sophisticated algorithms for edge resource provisioning on containers to create a virtual cloud environment. These other solutions are not true cloud systems. Golem only deals with computation, chopping down a task into many smaller tasks to feed them to many systems for parallel computation, and then reassembling the results. Golem is like Amazon Lambda, while Subutai is like EC2. Golem only goes so far, only working on certain kinds of problems. It is not an IaaS cloud implementation like Subutai. Likewise, neither is SONM.
 
 More importantly, unlike other products that are at the very early stages of product development, Subutai is a mature, functioning platform, and is already being deployed by a community of users.
 
-##### _Can I use Subutai on its own? Do I need to use the Bazaar?_
+#### _Can I use Subutai on its own? Do I need to use the Bazaar?_
 Yes, you can use the Subutai PeerOS independently. Users are free to choose to utilize one, some, or all Subutai products. You do not need to join the Bazaar or use the Blockchain Router in order to benefit from the PeerOS features.
 
-##### _Is GoodWill a blockchain based currency, or is it handed out by the Bazaar?_
+#### _Is GoodWill a blockchain based currency, or is it handed out by the Bazaar?_
 GoodWill is the token currency used in the Subutai Bazaar. It is a lightweight digital asset token used in the exchange and purchase of peer resources and other services. It is not blockchain based, and cannot be exchanged for value outside the Subutai platform.
 
-##### _What is KHAN?_
+#### _What is KHAN?_
 KHAN™ is an Ethereum blockchain-based reserve currency token that is the default and ubiquitous currency across the Subutai Platform. KHAN’s reserve currency used across ISPs is similar to USD across countries; as a utility token (vs. security token), KHAN can be reliably used without restriction worldwide, independently of the Subutai platform.
 
-##### _Who is behind Subutai?_
+#### _Who is behind Subutai?_
 Subutai is a product of OptDyn, Inc., a five year old company with a multinational, globally-distributed team. OptDyn leadership includes Open Source trailblazers:
 * co-CEO Jon "maddog" Hall (early Linux evangelist, educator, advisor, Linux Pro Magazine columnist, and Board Chair for the Linux Professional Institute);
 * Founder and co-CEO Alex Karasulu (original author of the Apache Directory Server, the foundation of IBM’s Rational Directory Server and Websphere Application Server; founder of Safehaus, whose Open Source low-resource mobile OTP algorithms have been adopted by Google Authenticator; developed software products that power solutions by Atlassian, Cisco, and Polycom); and

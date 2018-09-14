@@ -1,4 +1,5 @@
 # FAQs
+Here are answers to frequently asked questions about Subutai, the open source project and the platform.
 
 ## General Questions
 

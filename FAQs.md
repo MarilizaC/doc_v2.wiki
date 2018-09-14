@@ -1,7 +1,7 @@
-# FAQs
+## FAQs
 Here are answers to frequently asked questions about Subutai, the open source project and the platform.
 
-## General Questions
+### General Questions
 
 ##### _What is Subutai PeerOS?_
 Subutai is a next generation peer-to-peer (P2P) cloud computing and Internet of Things platform. Subutai peers collaborate and share resources to create secure virtual environments, tying together the shared network and machine resources across peers. Subutai’s cloud software stack is mature (v7.0), easy-to-deploy, proven, and can be immediately applied across countless application areas, both commercially and privately.

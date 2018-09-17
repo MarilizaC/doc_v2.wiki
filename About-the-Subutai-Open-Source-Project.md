@@ -54,4 +54,5 @@ Join our social media channels to get updates on the latest release, news, and a
  * <a href="https://www.linkedin.com/company/subutai-social-cloud/"> LinkedIn</a>
  * <a href="https://www.facebook.com/SubutaiKHAN/"> Facebook</a> 
  * <a href="https://t.me/SubutaiKHAN">Telegram</a>
+ * <a href="https://slack.subutai.io">Slack</a>
 </p>

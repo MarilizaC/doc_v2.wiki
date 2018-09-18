@@ -9,8 +9,7 @@
 <details><summary><a href="https://github.com/MarilizaC/doc_v2/wiki/About-the-Subutai-Platform">About the Subutai Platform</a></summary>    
     
  * [Glossary](https://github.com/MarilizaC/doc_v2/wiki/Glossary)     
- * [FAQs](https://)  
- * [Use Cases](https://)  
+ * [FAQs](https://)   
  * [Get Support](https://)  
 
 </details> 

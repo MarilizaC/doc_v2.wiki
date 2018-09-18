@@ -48,9 +48,8 @@ KHAN™ is an Ethereum blockchain-based reserve currency token that is the defau
 
 #### _Who is behind Subutai?_
 Subutai is a product of OptDyn, Inc., a five year old company with a multinational, globally-distributed team. OptDyn leadership includes Open Source trailblazers:
-* co-CEO Jon "maddog" Hall (early Linux evangelist, educator, advisor, Linux Pro Magazine columnist, and Board Chair for the Linux Professional Institute);
-* Founder and co-CEO Alex Karasulu (original author of the Apache Directory Server, the foundation of IBM’s Rational Directory Server and Websphere Application Server; founder of Safehaus, whose Open Source low-resource mobile OTP algorithms have been adopted by Google Authenticator; developed software products that power solutions by Atlassian, Cisco, and Polycom); and
-* Director of Marketing and Media Sally Khudairi (Apache Software Foundation VP Marketing & Publicity; former W3C Head of Communications; launched Creative Commons).
+* Founder and CEO Alex Karasulu (original author of the Apache Directory Server, the foundation of IBM’s Rational Directory Server and Websphere Application Server; founder of Safehaus, whose Open Source low-resource mobile OTP algorithms have been adopted by Google Authenticator; developed software products that power solutions by Atlassian, Cisco, and Polycom); and
+* Founder and Director of Marketing and Media Sally Khudairi (Apache Software Foundation VP Marketing & Publicity; former W3C Head of Communications; launched Creative Commons).
 
 To better know our leaders and advisors, click [here](https://optdyn.com/about).
 

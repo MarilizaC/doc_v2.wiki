@@ -19,5 +19,4 @@ To find out more, see [Subutai P2P Cloud Platform](https://subutai.io/p2p-cloud-
 The following topics contain quick facts and details to give you an idea of what the Subutai platform is all about:
 * **Glossary**
 * **FAQs**
-* **Use Cases**
 * **Get Support**

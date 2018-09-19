@@ -14,6 +14,9 @@
 
 Here you can find the instructions and guidelines on installing, running, and making the best possible use of the Subutai products and components.
 
+- **Getting Started with Subutai**  
+  Your quick guide to setting up the Subutai products and components.
+
 - **Working with Subutai**  
   Learn about the products and how to use their features.
   
@@ -33,9 +36,6 @@ Here you can find the instructions and guidelines on installing, running, and ma
     </td>  
   </tr>
   </table>
-  
-- **Getting Started**  
-  Your quick guide to setting up the Subutai products and components.
 
 - **Using the Subutai Components**  
  Aside from the products, learn about the software components that enable easy integration, management, and access to Subutai’s features. 

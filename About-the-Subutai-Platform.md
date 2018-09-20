@@ -3,7 +3,7 @@
 <p align="middle"><i>Subutai&trade; : the world’s first intelligent <br> Peer-to-Peer (P2P) Cloud Computing platform
 </i></p> 
 
-Subutai is:
+Subutai is 
 * _Intelligent_: uses machine learning and predictive analytics for adaptive clouds
 * _Simple_: users don’t have to be IT professionals to install and use cloud applications
 * _Self-managing_: cloud applications manage themselves without requiring IT staff

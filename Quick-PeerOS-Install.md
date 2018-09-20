@@ -14,7 +14,7 @@ The easiest and quickest way to get a Subutai Peer running on any platform is to
 Download the latest Vagrant 2.0.1 and VirtualBox 5.1.0 or higher from their respective websites.    
 :pencil: **``Note``** | Don't use package managers to install these software: package manager versions are usually out of date. 
 
-With the prerequisite software installed, follow the steps below:
+With the prerequisite software installed, you can proceed to the steps below:
 
 1. Create the Vagrantfile (minimal) with the subutai/stretch box (Debian-based)   
 `$ vagrant init --minimal subutai/stretch`
@@ -28,7 +28,7 @@ With the prerequisite software installed, follow the steps below:
 
 During processing, when asked for the bridge interface you want to use, the first option provided by Vagrant is usually the right one. This is the network interface that is actively used to connect to the Internet.
 
-#### Congratulations! You have a peer!   
+**_Congratulations! You have a peer!_**   
 At the end of the output, you should see a message similar to the following:
 
 ```

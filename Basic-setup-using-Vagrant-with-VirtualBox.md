@@ -7,7 +7,7 @@ Download the latest Vagrant 2.0.1 and VirtualBox 5.1.0 or higher from their resp
 
 With the prerequisite software installed, you can proceed to the steps below:
 
-1. Create the Vagrantfile (minimal) with the subutai/stretch box (Debian-based)   
+1. Create the Vagrantfile with the subutai/stretch box (Debian-based)   
 `$ vagrant init --minimal subutai/stretch`
 
 2. Install the subutai and vbguest vagrant plugins   

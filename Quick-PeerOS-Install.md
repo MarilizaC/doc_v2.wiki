@@ -1,5 +1,6 @@
 ## Quick PeerOS Install
-The quick install method uses Vagrant with VirtualBox or other supported hypervisors.   
+The following quick install methods use Vagrant with VirtualBox or other supported hypervisors: 
+  
 * Basic setup using Vagrant with VirtualBox
 * Basic setup using Vagrant with other supported hypervisors
 

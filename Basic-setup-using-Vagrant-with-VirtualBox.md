@@ -44,7 +44,7 @@ default: If you forget the url, just take a look in .vagrant/generated.yml
 #### _What's Next?_
 After your peer has been created, you can to log into its Management Console to perform updates and maintenance tasks. To access the Console: 
 
-* From the output above, you can see the IP based URL (IP address and port number) of the Console, which you can enter on a browser's address bar:   
+* From the output above, you can see the IP based URL (host IP address and port number) of the Console, which you can enter on a browser's address bar:   
 `Console URL: https://172.16.1.121:8443`
 
 * Below the URL are the login credentials:   

@@ -10,7 +10,7 @@ Before installing a provider, it is important that you have configured [Vagrant]
 At Subutai, we have built Vagrant boxes, available on Vagrant Cloud, for the following Vagrant providers:
 
 <table>
-<th rowspan="2">Vagrant provider (supported versions/editions)</th>
+<th rowspan="2">Vagrant provider <br> (supported versions/editions)</th>
 <th colspan="3">Supported OS</th>
 </th>
 <tr>

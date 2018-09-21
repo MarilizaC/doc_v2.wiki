@@ -23,7 +23,7 @@ With the prerequisite software installed, you can proceed to the steps below:
 During processing, when asked for the bridge interface you want to use, the first option provided by Vagrant is usually the right one. This is the network interface that is actively used to connect to the Internet.
 
 #### _Congratulations! You have a peer!_   
-Towards the end of processing, you should see a message similar to the following:
+At the end of processing, you should see the following message indicating that the peer has been successfully created:
 
 ```
 default:

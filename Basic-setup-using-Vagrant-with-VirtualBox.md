@@ -3,7 +3,7 @@ The easiest and quickest way to get a Subutai Peer running on any platform is to
 
 **_Prerequisites_**   
 Download the latest Vagrant 2.0.1 and VirtualBox 5.1.0 or higher from their respective websites.    
-:pencil: **``Note``** | Don't use package managers to install these software: package manager versions are usually out of date. 
+:pencil: **Note** | Don't use package managers to install these software: package manager versions are usually out of date. 
 
 With the prerequisite software installed, you can proceed to the steps below:
 

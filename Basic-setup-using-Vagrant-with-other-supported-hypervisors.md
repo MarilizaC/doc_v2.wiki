@@ -1,6 +1,6 @@
 ### Basic setup using Vagrant with other supported hypervisors
 
-You can launch your own peers using Vagrant and the hypervisor of your choice. This guide shows you how to set up the supported Vagrant provider for your type of machine and use a Vagrant box created by Subutai to launch your peer. 
+You can launch your own peers using Vagrant and the hypervisor of your choice. This guide shows you how to set up the supported Vagrant provider and use a Vagrant box created by Subutai to launch your peer. 
 
 ***
 **_Prerequisites_**  
@@ -56,7 +56,7 @@ At Subutai, we have built Vagrant boxes, available on Vagrant Cloud, for the fol
 </tr>
 </table>
 
-There are two boxes to choose from, for each supported Vagrant provider. The boxes use a different Linux OS flavor for the guest virtual machine OS.
+Here are the boxes to choose from, two versions for each supported Vagrant provider. The boxes use a different Linux OS flavor for the guest virtual machine OS.
 
 * [Debian 9.x (Stretch)](https://app.vagrantup.com/subutai/boxes/stretch) 
 * [Ubuntu 16.04 (Xenial)](https://app.vagrantup.com/subutai/boxes/xenial) 

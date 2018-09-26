@@ -1,5 +1,5 @@
 ### Basic setup using Vagrant with VirtualBox
-The easiest and quickest way to get a Subutai Peer running on any platform is to use Vagrant with VirtualBox. This guide shows you how to set up Vagrant and create a peer based on Debian 9.x.
+The easiest and quickest way to get a Subutai Peer running on any platform is to use Vagrant with VirtualBox. This guide shows you how to set up Vagrant for Subutai and create a peer based on Debian 9.x.
 
 ***
 **_Prerequisites_**  

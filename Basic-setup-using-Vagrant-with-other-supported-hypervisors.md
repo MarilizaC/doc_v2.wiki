@@ -7,6 +7,8 @@ You can launch your own peers using Vagrant and the hypervisor of your choice. T
 Before installing a provider, it is important that you have configured [Vagrant](https://www.vagrantup.com/downloads.html) and the hypervisor of your choice. Some hypervisors may require additional configuration, which is outside the scope of this guide. You also need the [Vagrant Subutai plugin](https://github.com/subutai-io/vagrant) installed on your system. 
 ***
 
+#### Supported Providers
+
 At Subutai, we have built Vagrant boxes, available on Vagrant Cloud, for the following Vagrant providers:
 
 <table>

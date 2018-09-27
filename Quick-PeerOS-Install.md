@@ -12,5 +12,4 @@ Choose the hypervisor of your choice or based on your system requirements. Be su
 
 For those who prefer a user interface, a similar setup can be completed through the Subutai Control Center desktop application. With the Control Center, you can create and manage peers, as well as other components, like environments and containers. For more information, see [Using the Control Center]().
 
-After creating a peer, you can modify the peer settings manually or by using one of the Subutai software components. For details about the software components [link here...]().
-
+After creating a peer, you can modify the peer settings manually or by using one of the Subutai software components. For details about the components, see [Using the Management Console]() or [Using the Control Center]().

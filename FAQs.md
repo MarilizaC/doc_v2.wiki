@@ -82,7 +82,7 @@ From the Subutai Console, go to System > Advanced > Logs. On the Logs page, clic
 No GoodWill needed in this case. You may write Subutai plugins and applications as much as you want, and then publish them in Bazaar’s Products section. This will enable others to search and use them. In fact, if you want to develop and contribute Blueprints in particular, you might earn GoodWill by publishing them in Bazaar where others can freely use them. To know more about this exciting program, see [Blueprint Hackathon](https://github.com/subutai-blueprints/hackathon/). 
 
 #### _The template is something you can make a container out of when building an environment, correct?_
-Yes, we have templates and they can be hierarchical just like Docker images. In fact we can convert docker images into our templates. So we can use a template when creating a container. We can then change that container and publish it again as a different template. So we can technically make containers using templates and make templates using containers.
+Yes, we have templates and they can be hierarchical just like Docker images. In fact we can convert Docker images into our templates. So we can use a template when creating a container. We can then change that container and publish it again as a different template. So we can technically make containers using templates and make templates using containers.
 
 #### _Is a template the same thing as a "product" as listed on the Hub? And, are those the same things that are available in the "Bazaar"?_
 “Hub” is the former name of “Bazaar”. A template is one type of product that is offered in Bazaar. Really, the ideas are just coming together and they keep growing. We want people to make GoodWill with anything that benefits others through the apps in Bazaar. So yes, a template, a blueprint, a plugin, or any other artifact that benefits others is a viable product whether free, exchanged with GoodWill, or anything else. We leave it up to the people, those in the ecosystem and within the collaborative consumption economy to decide.
@@ -113,10 +113,8 @@ Second, you need to create an environment on the peer. Building an environment s
 #### _I’m not clear about using the Subutai Control Center and Subutai P2P. Do I have to use them both?_
 With the Control Center, you can easily access and manage peers and environments, as well as perform SSH into containers, all from your desktop. To allow your peers to join the swarm and to enable communications via SSH or remote desktop, install the P2P daemon, which is integrated in the Control Center.
 
-If you do not own or operate peers, you can use the Control Center, without the P2P daemon, to monitor or connect with environments and their containers. 
-
 #### _How do I SSH into containers from the Control Center?_
-Performing an SSH into containers requires an SSH key to the environment. You can assign SSH keys from the SSH-keys management screen of the Control Center. Once you have assigned the keys, you can go to the Environments screen where you can select the container you want to access. 
+Performing an SSH into containers requires an SSH key to the environment. You can assign SSH keys from the SSH-keys management screen of the Control Center. Once you have assigned the keys, you can go to the Environments screen where you can select the container you want to access. Detailed instructions for deploying SSH keys and accessing containers are available in the [Access and Manage Environments]().
 
 #### _Does Subutai work on mobile CPU architecture as Raspberry Pi?_
 Yes. Future releases will have ARM client and even peer support. To get updated with the latest releases and upcoming features, connect with us at any of our social channels:

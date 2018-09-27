@@ -67,11 +67,11 @@ Log in to the Console, and then from the System menu, select Updates. On the Upd
 From a terminal, you can perform updates for resource hosts, management host, and P2P daemon. On your open CLI terminal, connect to the peer via SSH. Then, execute any of the following commands:
 
    * Resource host update   
-     `<sudo> subutai update rh`
+     `subutai update rh`
    * Resource host management update   
-     `<sudo> subutai update management`
+     `subutai update management`
    * Update packages inside a peer   
-     `<sudo> apt-get dist-upgrade`
+     `apt-get dist-upgrade`
 
 #### _How to export Karaf Logs from the Subutai Console?_
 From the Subutai Console, go to System > Advanced > Logs. On the Logs page, click **Export**. 

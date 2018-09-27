@@ -66,10 +66,12 @@ Log in to the Console, and then from the System menu, select Updates. On the Upd
 * From a CLI terminal   
 From a terminal, you can perform updates for resource hosts, management host, and P2P daemon. On your open CLI terminal, connect to the peer via SSH. Then, execute any of the following commands:
 
-   * Resource host update
-     <sudo> subutai update rh
-   * Resource host management update
-     <sudo> subutai update management
+   * Resource host update   
+     `<sudo> subutai update rh`
+   * Resource host management update   
+     `<sudo> subutai update management`
+   * Update packages inside a peer   
+     `<sudo> apt-get dist-upgrade`
 
 #### _How to export Karaf Logs from the Subutai Console?_
 From the Subutai Console, go to System > Advanced > Logs. On the Logs page, click **Export**. 
@@ -83,7 +85,7 @@ No GoodWill needed in this case. You may write Subutai plugins and applications 
 Yes, we have templates and they can be hierarchical just like Docker images. In fact we can convert docker images into our templates. So we can use a template when creating a container. We can then change that container and publish it again as a different template. So we can technically make containers using templates and make templates using containers.
 
 #### _Is a template the same thing as a "product" as listed on the Hub? And, are those the same things that are available in the "Bazaar"?_
-“Hub” is the former name of “Bazaar”. A template is one type of product that is offered in Bazaar. Really, the ideas are just coming together and they keep growing. We want people to make GoodWill with anything that benefits others through the Apps in Bazaar. So yes, a template, a blueprint, a plugin, or any other artifact that benefits others is a viable product whether free, exchanged with GoodWill, or anything else. We leave it up to the people, those in the ecosystem and within the collaborative consumption economy to decide.
+“Hub” is the former name of “Bazaar”. A template is one type of product that is offered in Bazaar. Really, the ideas are just coming together and they keep growing. We want people to make GoodWill with anything that benefits others through the apps in Bazaar. So yes, a template, a blueprint, a plugin, or any other artifact that benefits others is a viable product whether free, exchanged with GoodWill, or anything else. We leave it up to the people, those in the ecosystem and within the collaborative consumption economy to decide.
 
 #### _I got error “Proxy required but not found" when trying to create a new port under Container Port Mapping, to access my environment. What do I do?_
 This error about proxy says there are no proxy peers available, which can be used as reverse proxy for domain & port mapping that you’ve created. Proxies are needed when your peer is behind a NAT and you want external users from the Internet to access services, like a web server. A server accessible from the open Internet can forward traffic to your peer’s services by tunneling through the P2P protocol. In this case the peer proxies your services. When no such peers are available you cannot expose services from your peer to the open Internet.

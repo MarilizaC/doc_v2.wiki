@@ -22,6 +22,8 @@ With the prerequisite software installed, you can proceed to the steps below:
 
 During processing, if asked for the bridge interface you want to use, the first option provided by Vagrant is usually the right one. This is the network interface that is actively used to connect to the Internet.
 
+In case you encounter an error during installation, see [Common errors encountered when using Vagrant plugins](https://github.com/MarilizaC/doc_v2/wiki/Maintaining-your-Vagrant-plugins#-common-errors-encountered-when-using-vagrant-plugins).
+
 #### _Congratulations! You have a peer!_   
 At the end of processing, you should see the following message indicating that the peer has been successfully created:
 

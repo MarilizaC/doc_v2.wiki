@@ -31,4 +31,4 @@ This browser plugin facilitates working with peers by managing PGP-based authent
 * **Using the Control Center**  
 This convenient desktop application is designed for working with Subutai Bazaar and PeerOS. Users can create and manage peers, environments, and containers using the features of the Control Center.
 * **Using the Management Console**   
-This online application exposes PeerOS functionality to enable creation and management of peers, environments, and containers.
+This online application exposes PeerOS functionality to enable creation and management of peers, environments, and containers. It is automatically installed and set up during peer creation.  

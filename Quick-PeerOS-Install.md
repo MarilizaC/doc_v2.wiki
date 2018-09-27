@@ -1,8 +1,8 @@
 ## Quick PeerOS Install
 The following quick install methods use Vagrant with VirtualBox or other supported hypervisors: 
   
-* Basic setup using Vagrant with VirtualBox
-* Basic setup using Vagrant with other supported hypervisors
+* [Basic setup using Vagrant with VirtualBox](https://github.com/MarilizaC/doc_v2/wiki/Basic-setup-using-Vagrant-with-VirtualBox)
+* [Basic setup using Vagrant with other supported hypervisors](https://github.com/MarilizaC/doc_v2/wiki/Basic-setup-using-Vagrant-with-other-supported-hypervisors)
 
 Choose the hypervisor of your choice or based on your system requirements. Be sure that your system can accommodate the default settings assigned to a peer, including the following:
 

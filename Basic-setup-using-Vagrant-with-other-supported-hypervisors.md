@@ -103,7 +103,7 @@ To install and use the provider:
    Go [here](https://www.vagrantup.com/docs/vmware/installation.html) for detailed instructions about the installation and license setup.   
    `vagrant plugin install vagrant-vmware-desktop`
 
-3. Launch a Subutai Peer using the Stretch box for the Parallels provider.   
+3. Launch a Subutai Peer using the Stretch box for the VMWare Desktop provider.   
    `vagrant init subutai/stretch`   
    `vagrant up --provider vmware_desktop`
 

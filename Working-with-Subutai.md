@@ -1,5 +1,5 @@
 # Working with Subutai
-* Getting Started with Subutai
+* [Getting Started with Subutai](#Getting-Started-with-Subutai)
 * Using PeerOS
   * Subutai PeerOS: An Overview 
   * Get to Know the PeerOS Components
@@ -9,7 +9,7 @@
 * Using Bazaar
 * Using the Blockchain Router
 
-## Getting Started with Subutai 
+## <a name="Getting-Started-with-Subutai"></a> Getting Started with Subutai 
 There are different ways to get started using Subutai, whether you want to set up peers and rent your compute resources or you want to look for available resources to rent.
 
 **⤿ Create a Bazaar account**   
@@ -18,8 +18,8 @@ Users who want to rent compute resources or those who are new to the Subutai pla
 **⤿ Create and run peers**   
 Peer owners or administrators can get started through these methods:
 
-* Do a quick install of the PeerOS, on Debian using Vagrant with VirtualBox or other hypervisors, and then get a peer running in no time. Your journey begins [here]().
-* Those who need a user interface can create peers using the Control Center desktop application. Get more information and instructions [here]().
+* Do a quick install of the PeerOS, using Vagrant with VirtualBox or other hypervisors, and then get a peer running in no time. Your journey begins [here]().
+* Those who need a user interface can create peers using the Control Center desktop application. You need a Bazaar account, which is used to log in to the Control Center. Get more information and instructions [here]().
 
 **⤿ Use a Subutai Blueprint**   
 Use enhanced templates that we call “Blueprints” to create cloud environments and install applications at the same time. Using blueprints is a quick way of deploying applications in a cloud environment, on a peer that you own or rent from another user. Check our growing collection of Blueprints: file hosting (Nextcloud); CMS (WordPress, Grav); smart contract development (Blockchain in a Box); gaming (Minecraft Server), and lots more. [Install a blueprint]().

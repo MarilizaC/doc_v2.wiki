@@ -1,4 +1,4 @@
-### Maintaining your Vagrant plugins
+### Maintain your Vagrant plugins
 Here are best practice guidelines when using the Vagrant providers and boxes:
 
 * Always make sure that your Vagrant boxes and plugins are up to date.

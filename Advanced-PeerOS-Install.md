@@ -119,11 +119,11 @@ To recover from an error during installation, you can manually run:
 `dpkg --configure zfs-dkms`
 
 ### Import the Management Container
-Now that you have successfully installed PeerOS and have an active resource host, you can import the Management software and its Console to convert this host into a Subutai peer:
+1. Now that you have successfully installed PeerOS and have an active resource host, you can import the Management software and its Console to convert this host into a Subutai peer:
 
 `# subutai import management`
 
-Restart services to make sure all goes smoothly:
+2. Restart services to make sure all goes smoothly:
 
 `# systemctl stop nginx && systemctl disable nginx && apt-get update && apt-get upgrade && systemctl restart subutai-nginx && systemctl status subutai-nginx`
 

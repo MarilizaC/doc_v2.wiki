@@ -63,7 +63,7 @@ Here are the boxes to choose from, two versions for each supported Vagrant provi
 * [Debian 9.x (Stretch)](https://app.vagrantup.com/subutai/boxes/stretch) 
 * [Ubuntu 16.04 (Xenial)](https://app.vagrantup.com/subutai/boxes/xenial) 
 
-In case you encounter an error during installation, see [Common errors encountered when using Vagrant plugins](https://github.com/MarilizaC/doc_v2/wiki/Maintaining-your-Vagrant-plugins#-common-errors-encountered-when-using-vagrant-plugins).
+In case you encounter an error during installation, see [Common errors encountered when using Vagrant plugins](https://github.com/MarilizaC/doc_v2/wiki/Maintain-your-Vagrant-plugins#-common-errors-encountered-when-using-vagrant-plugins).
 
 #### Libvirt setup
 Between Libvirt's QEMU and KVM hypervisors with remote management capabilities, the Vagrant Subutai plugin currently supports only the local KVM hypervisor.   

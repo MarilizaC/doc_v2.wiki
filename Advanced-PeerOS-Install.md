@@ -28,7 +28,7 @@ When running Subutai on a virtual machine, take note of the following guidelines
 
 #### Operating system requirements
 Review these general caveats and requirements for the operating system on which you want to install Subutai:
-* Using a freshly installed Debian stable operating system is preferable.
+* Using a freshly installed and stable version of Debian operating system is preferable.
 * Update all system components to the latest available version including system libraries and the kernel.
 * Avoid installing additional components on the system.
 * Avoid desktop distributions due to NetworkManager’s dnsmasq running on port 53.    
@@ -55,7 +55,7 @@ Using a guest virtual machine allows for maximum flexibility to install a stock 
 
 Virtual or not, desktop editions should be avoided. Besides unnecessarily wasting resources for the windowing system, they use NetworkManager that installs dnsmasq on port 53. If you do need to use a desktop operating system, here are the procedures to ensure that dnsmasq is disabled: 
 
-1. Check if port 53 is already bound.   
+1. Check if port 53 is already bound:      
    `~$ sudo lsof -i :53`   
   
    Any output from `lsof` means that port 53 is being used.
@@ -74,7 +74,7 @@ Virtual or not, desktop editions should be avoided. Besides unnecessarily wastin
     [ifupdown]   
     managed=false
     ```   
-4. Remove `resolv.conf` and then restart the Network Manager.   
+4. Remove `resolv.conf` and then restart NetworkManager:       
    `~$ sudo rm /etc/resolv.conf`   
    `~$ sudo service network-manager restart`   
    `~$ sudo killall dnsmasq`
@@ -91,26 +91,26 @@ Virtual or not, desktop editions should be avoided. Besides unnecessarily wastin
 
    Optionally, you can use packages from Debian backports:    
    Add `deb http://deb.debian.org/debian stretch-backports main contrib` to `/etc/apt/sources.list`.
-2. Run `apt update`.
+2. Run: `apt update`
 3. Install `zfsutils`:
    `apt install spl-dkms && apt install zfsutils-linux`
 
    If you are installing packages from Debian backports, run these instead:    
    `apt install -t stretch-backports dkms spl-dkms`   
    `apt install -t stretch-backports zfs-dkms`
-4. Run `/sbin/modprobe zfs`.
-5. Create your storage partition using `ZFS`   
+4. Run: `/sbin/modprobe zfs`
+5. Create your storage partition using `ZFS`:       
    `zpool create -f subutai /<path to your device>` (for example, `/dev/xvdb`).
 6. Create your mountpoint:   
    `zfs create -o mountpoint="/var/lib/lxc" subutai/fs`
 7. Install `lxc`: `apt install lxc`
-8. Add the Subutai repository to `apt`   
+8. Add the Subutai repository to `apt`:   
    `echo "deb http://deb.subutai.io/subutai prod main" > /etc/apt/sources.list.d/subutai.list`
-9. Make sure `dirmngr` is installed   
+9. Make sure `dirmngr` is installed:   
    `apt-get install dirmngr`
-10. Add security keys   
+10. Add security keys:   
    `apt-key adv --recv-keys --keyserver keyserver.ubuntu.com C6B2AC7FBEB649F1`
-11. Update `apt` and install Subutai    
+11. Update `apt` and install Subutai:    
    `apt update && apt install subutai`
 
 #### Troubleshooting installation errors  

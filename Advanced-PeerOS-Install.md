@@ -87,7 +87,7 @@ Virtual or not, desktop editions should be avoided. Besides unnecessarily wastin
 ### Install Subutai PeerOS
 :heavy_exclamation_mark: All files must be run as root or sudo user.
 
-1. Add contrib and non-free to your main repository. For example, `sed -i ‘s/main/main contrib non-free/g’ /etc/apt/sources.list`
+1. Add `contrib` and `non-free` to your main repository. For example, `sed -i ‘s/main/main contrib non-free/g’ /etc/apt/sources.list`
 
    Optionally, you can use packages from Debian backports:    
    Add `deb http://deb.debian.org/debian stretch-backports main contrib` to `/etc/apt/sources.list`.
@@ -131,7 +131,7 @@ Restart services to make sure all goes smoothly:
 When installing directly on a desktop edition, the NetworkManager configuration may not configure the `/etc/resolv.conf`  file properly to resolve CDN addresses causing and displaying - “CDN unreachable errors” - with the `import` command. If this happens, you must configure NetworkManager to use the right nameserver. For more information, refer to the note on step 4 of [Using a desktop operating system](#Using-desktop-operating-system). 
 
 #### Congratulations! You have a peer!
-At the end of the output stream, you should see the Management Console’s URL, as shown in the screenshot below (within the red box).
+At the end of the output stream, you should see the Management Console’s URL, as shown in the screenshot below (within the red box).    
 (insert screenshot here)
 
 Using this URL, you can access the Management Console and manage the peer. On the output stream, the default admin password, "secret", is also provided. On your first login, you can assign your own admin password. 

@@ -121,11 +121,11 @@ To recover from an error during installation, you can manually run:
 ### Import the Management Container
 1. Now that you have successfully installed PeerOS and have an active resource host, you can import the Management software and its Console to convert this host into a Subutai peer:
 
-`# subutai import management`
+   `# subutai import management`
 
 2. Restart services to make sure all goes smoothly:
 
-`# systemctl stop nginx && systemctl disable nginx && apt-get update && apt-get upgrade && systemctl restart subutai-nginx && systemctl status subutai-nginx`
+   `# systemctl stop nginx && systemctl disable nginx && apt-get update && apt-get upgrade && systemctl restart subutai-nginx && systemctl status subutai-nginx`
 
 #### Troubleshooting a CDN unreachable error   
 When installing directly on a desktop edition, the NetworkManager configuration may not configure the `/etc/resolv.conf`  file properly to resolve CDN addresses causing and displaying - “CDN unreachable errors” - with the `import` command. If this happens, you must configure NetworkManager to use the right nameserver. For more information, refer to the note on step 4 of [Using a desktop operating system](#Using-desktop-operating-system). 

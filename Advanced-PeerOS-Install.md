@@ -47,6 +47,6 @@ Review these general caveats and requirements for the operating system on which 
   
   To verify, run `sudo lsof -i :53`, for example. 
 
-* After your installation, set the file descriptor limit by adding it to the /etc/profile file:   
+* After your installation, set the file descriptor limit by adding it to the `/etc/profile` file:   
   `echo “ulimit -n 65535”`
 * Make sure to restart your computer after you have completed the installation and set up procedures.

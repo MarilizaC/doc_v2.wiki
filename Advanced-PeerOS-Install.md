@@ -27,13 +27,13 @@ When running Subutai on a virtual machine, take note of the following guidelines
   * A virtual machine is not necessary, but will prove a convenient approach. Peers can be installed on an existing physical host with full security and isolation without a VM. In this case, similar hardware requirements apply to the existing physical host.
 
 #### Operating system requirements
-
 Review these general caveats and requirements for the operating system on which you want to install Subutai:
 * Using a freshly installed Debian stable operating system is preferable.
 * Update all system components to the latest available version including system libraries and the kernel.
-* Avoid installing additional components on the system.    
+* Avoid installing additional components on the system.
 * Avoid desktop distributions due to NetworkManager’s dnsmasq running on port 53.    
-* Ensure that the system has network connectivity (via a bridge if virtual), either with a static IP or one provided by DHCP.    
+  :heavy_exclamation_mark: If not possible, be sure to disable dnsmasq on desktop editions.
+* Ensure that the system has network connectivity (via a bridge if virtual), either with a static IP or one provided by DHCP.
 * Before installing Subutai, verify that the required network ports listed below are not used:
   * udp/53 - DNS service port
   * udp/67 - DHCP service port
@@ -44,9 +44,7 @@ Review these general caveats and requirements for the operating system on which 
   * tcp/8086 - Metrics service port
   * tcp/8443 - Subutai Management Console web service port
   * tcp/8444 - Subutai Management LAN communication service port
-  
-  To verify, run `sudo lsof -i :53`, for example. 
-
+  To verify, run `sudo lsof -i :53`, for example.
 * After your installation, set the file descriptor limit by adding it to the `/etc/profile` file:   
   `echo “ulimit -n 65535”`
 * Make sure to restart your computer after you have completed the installation and set up procedures.

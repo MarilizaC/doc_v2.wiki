@@ -10,8 +10,8 @@ Choose the hypervisor of your choice or based on your system requirements. Be su
 * Disk storage size: 50 GB
 * CPU quantity: 2 (cores)
 
-To troubleshoot installation errors, see [Common errors encountered when using Vagrant plugins](https://github.com/MarilizaC/doc_v2/wiki/Maintaining-your-Vagrant-plugins#-common-errors-encountered-when-using-vagrant-plugins).
+To troubleshoot installation errors, see [Common errors encountered when using Vagrant plugins](https://github.com/MarilizaC/doc_v2/wiki/Maintain-your-Vagrant-plugins#-common-errors-encountered-when-using-vagrant-plugins).
 
 For those who prefer a user interface, a similar setup can be completed through the Subutai Control Center desktop application. With the Control Center, you can create and manage peers, as well as other components, like environments and containers. For more information, see [Using the Control Center]().
 
-After creating a peer, you can modify the peer settings manually or by using one of the Subutai software components. For details about the components, see [Using the Management Console]() or [Using the Control Center](). For maintenance of your Vagrant plugins, refer to [Maintaining your Vagrant plugins](https://github.com/MarilizaC/doc_v2/wiki/Maintaining-your-Vagrant-plugins).
+After creating a peer, you can modify the peer settings manually or by using one of the Subutai software components. For details about the components, see [Using the Management Console]() or [Using the Control Center](). For maintenance of your Vagrant plugins, refer to [Maintain your Vagrant plugins](https://github.com/MarilizaC/doc_v2/wiki/Maintain-your-Vagrant-plugins).

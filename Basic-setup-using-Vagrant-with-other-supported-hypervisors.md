@@ -7,7 +7,7 @@ You can launch your own peers using Vagrant and the hypervisor of your choice. T
 Before installing a provider, it is important that you have configured [Vagrant](https://www.vagrantup.com/downloads.html) and the hypervisor of your choice. Some hypervisors may require additional configuration, which is outside the scope of this guide. You also need the [Vagrant Subutai plugin](https://github.com/subutai-io/vagrant) installed on your system. 
 ***
 
-#### Supported Providers
+#### Supported providers
 
 At Subutai, we have built Vagrant boxes, available on Vagrant Cloud, for the following Vagrant providers:
 
@@ -96,10 +96,12 @@ To install and use the provider (on Mac only):
    `vagrant up --provider parallels`
  
 #### VMware Fusion and Workstation setup
-The Vagrant VMware plugin, a commercial product provided by HashiCorp, requires the purchase of a license to operate. To purchase a license, visit the Vagrant VMware provider page. The Vagrant VMware plugin is compatible with both the regular and Pro versions of VMware Fusion and VMware Workstation.
+The Vagrant VMware plugin, a commercial product provided by [HashiCorp](https://www.hashicorp.com), requires the purchase of a provider license to operate. To purchase a license, visit the [Vagrant VMware provider](https://www.vagrantup.com/vmware/#buy-now) page. The Vagrant VMware plugin is compatible with both the regular and Pro versions of VMware Fusion and VMware Workstation.
 
 To install and use the provider:
-1. Make sure that you have VMware Workstation (Linux and Windows) or VMware Fusion (Mac OS) already installed.
+1. Make sure that you have installed either one of these supported hypervisors:    
+   * [VMware Workstation](https://kb.vmware.com/s/article/2057907) (Linux and Windows)
+   * [VMware Fusion](https://kb.vmware.com/s/article/2014097) (Mac OS) 
 2. Install the Vagrant VMware Desktop Provider plugin.
 
    1. Install the Vagrant VMware Utility, a system installation package available for download [here](https://www.vagrantup.com/docs/vmware/vagrant-vmware-utility.html).
@@ -117,7 +119,7 @@ Vagrant comes ready with a built-in provider for Hyper-V and VirtualBox, so you 
 1. Install Hyper-V or VirtualBox on your machine.   
    :heavy_exclamation_mark: Hyper-V requires that you execute Vagrant with Administrative privileges. The same privileges are required when creating and managing virtual machines with Hyper-V. Vagrant displays an error if you do not have the proper permissions.
 
-   * For Hyper-V on Windows 10, follow the detailed procedures on these sites:
+   * For Hyper-V on Windows 10, follow the detailed procedures on any of these sites:
      * [Enable Hyper-V](https://docs.microsoft.com/en-us/virtualization/hyper-v-on-windows/quick-start/enable-hyper-v)
      * [Enabling Hyper-V on Windows 10](https://blogs.technet.microsoft.com/canitpro/2015/09/08/step-by-step-enabling-hyper-v-for-use-on-windows-10/)
 

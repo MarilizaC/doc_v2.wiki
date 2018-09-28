@@ -3,8 +3,8 @@
 Users can manually install PeerOS through the Advanced Install option, which allows flexibility in that you can specify the configurations to be included in the setup. This guide describes the recommended way of installing Subutai PeerOS on a fresh Debian system. Alternatively, the [Quick Install]() option is also available, which uses the default setup and settings. 
 
 Subutai, which is based on Debian, has its own Debian repository. Setting up the Debian system involves the following procedures:
-* Installing Subutai to convert the host into a Subutai Resource Host (RH)
-* Importing a special container named “management”, which automatically installs the Subutai Management Console in the RH, to convert it into a Subutai Peer
+1. Installing Subutai to convert the host into a Subutai Resource Host (RH)
+2. Importing a special container named “management”, which automatically installs the Subutai Management Console in the RH, to convert it into a Subutai Peer
 
 #### Before you start
 :heavy_exclamation_mark: Don’t forget to set aside extra disk, partition, or volume.
@@ -119,7 +119,7 @@ To recover from an error during installation, you can manually run:
 `dpkg --configure zfs-dkms`
 
 ### Import the Management Container
-Now that you have successfully installed Subutai, and have an active resource host, you can import the Management software and its Console to convert this host into a peer:
+Now that you have successfully installed PeerOS and have an active resource host, you can import the Management software and its Console to convert this host into a Subutai peer:
 
 `# subutai import management`
 
@@ -132,7 +132,7 @@ When installing directly on a desktop edition, the NetworkManager configuration 
 
 #### Congratulations! You have a peer!
 At the end of the output stream, you should see the Management Console’s URL, as shown in the screenshot below (within the red box).
-
+(insert screenshot here)
 
 Using this URL, you can access the Management Console and manage the peer. On the output stream, the default admin password, "secret", is also provided. On your first login, you can assign your own admin password. 
 

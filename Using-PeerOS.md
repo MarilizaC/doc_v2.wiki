@@ -10,7 +10,7 @@ This section contains the instructions for installing and setting up Subutai Pee
 * Basic setup using Vagrant with VirtualBox
 * Basic setup using Vagrant with other supported hypervisors 
 
-#### Advanced PeerOS Install
+#### [Advanced PeerOS Install](https://github.com/MarilizaC/doc_v2/wiki/Advanced-PeerOS-Install)
 
 #### Manage Peers
 * Access and manage peers through the Subutai Console

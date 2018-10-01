@@ -65,8 +65,9 @@ Here are the boxes to choose from, two versions for each supported Vagrant provi
 
 In case you encounter an error during installation, see [Common errors encountered when using Vagrant plugins](https://github.com/MarilizaC/doc_v2/wiki/Maintain-your-Vagrant-plugins#-common-errors-encountered-when-using-vagrant-plugins).
 
-#### Libvirt setup
-Between Libvirt's QEMU and KVM hypervisors with remote management capabilities, the Vagrant Subutai plugin currently supports only the local KVM hypervisor.   
+<details><summary><strong> Libvirt setup </strong></summary>
+
+<p> Between Libvirt's QEMU and KVM hypervisors with remote management capabilities, the Vagrant Subutai plugin currently supports only the local KVM hypervisor.  
 
 :heavy_check_mark: Vagrant modifications can be made to create remote KVM-based virtual machines, but that is beyond the scope of this guide.
 
@@ -81,8 +82,13 @@ To install and use the provider (on Linux variants only):
 3. Launch a Subutai Peer using the Stretch box with the Libvirt provider.   
    `vagrant init subutai/stretch`   
    `vagrant up --provider libvirt`
+</p>
 
-#### Parallels Desktop setup 
+</details> 
+
+<details><summary><strong> Parallels Desktop setup </strong></summary>
+
+<p>
 For this commercial desktop hypervisor, only Parallels version 10 and above are supported and only the Pro and Business editions can be used with the Vagrant Parallels provider.
 
 To install and use the provider (on Mac only):
@@ -94,8 +100,13 @@ To install and use the provider (on Mac only):
 3. Launch a Subutai Peer using the Stretch box for the Parallels provider.   
    `vagrant init subutai/stretch`   
    `vagrant up --provider parallels`
- 
-#### VMware Fusion and Workstation setup
+</p>
+
+</details>  
+
+<details><summary><strong> VMware Fusion and Workstation setup </strong></summary>
+
+<p>
 The Vagrant VMware plugin, a commercial product provided by [HashiCorp](https://www.hashicorp.com), requires the purchase of a provider license to operate. To purchase a license, visit the [Vagrant VMware provider](https://www.vagrantup.com/vmware/#buy-now) page. The Vagrant VMware plugin is compatible with both the regular and Pro versions of VMware Fusion and VMware Workstation.
 
 To install and use the provider:
@@ -112,8 +123,13 @@ To install and use the provider:
 3. Launch a Subutai Peer using the Stretch box for the VMWare Desktop provider.   
    `vagrant init subutai/stretch`   
    `vagrant up --provider vmware_desktop`
+</p>
 
-#### Hyper-V and VirtualBox setup   
+</details>
+
+<details><summary><strong> Hyper-V and VirtualBox setup </strong></summary>  
+
+<p>
 Vagrant comes ready with a built-in provider for Hyper-V and VirtualBox, so you do not need to install one. The Hyper-V provider is compatible with Windows Enterprise, Professional, or Education 8.1 and higher versions only. 
 
 1. Install Hyper-V or VirtualBox on your machine.   
@@ -137,3 +153,6 @@ Vagrant comes ready with a built-in provider for Hyper-V and VirtualBox, so you 
      `vagrant plugin install vagrant-vbguest`   
      `vagrant init subutai/stretch`   
      `vagrant up --provider virtualbox`   
+</p>
+
+</details>

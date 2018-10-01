@@ -19,8 +19,8 @@
  </summary>    
     
  * [Glossary](https://github.com/MarilizaC/doc_v2/wiki/Glossary)     
- * [FAQs](https://)   
- * [Get Support](https://)  
+ * [FAQs](https://github.com/MarilizaC/doc_v2/wiki/FAQs)   
+ * [Get Support](https://github.com/MarilizaC/doc_v2/wiki/Get-Support)  
 </details> 
  
 #### [Working with Subutai](https://github.com/MarilizaC/doc_v2/wiki/Working-with-Subutai)

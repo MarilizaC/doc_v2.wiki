@@ -39,11 +39,11 @@ Users who need the convenience of a user interface can use the Subutai Console o
 #### <a name="Update-resource-hosts"></a> Update resource hosts and other components 
 Other maintenance tasks within PeerOS include performing updates to resource hosts, management software, and components. You can use these commands on a CLI terminal with SSH access to the peer:
 
-* Update resource host
+* Update resource host   
   `subutai update rh`
-* Update management host
+* Update management host   
   `subutai update management`
-* Update packages within your peer
+* Update packages within your peer   
   `apt-get dist-upgrade`
 
 If you have the Control Center installed, you can perform updates from the Updates tab under Menu > Settings. Check for available updates and then perform them one at a time. For detailed instructions, see [Control Center Updates]().

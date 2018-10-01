@@ -30,7 +30,7 @@ Here are the integrated components behind the Subutai PeerOS:
  <tr>
    <td> Management Console
    </td>
-   <td> The <a href=""> Subutai Management Console (link -- How to use Subutai Console) </a> application exposes peer functionality and allows it to be registered with Bazaar.
+   <td> The <a href=""> Subutai Management Console (link -- How to use Subutai Console) </a> of the Management Software is an application that exposes peer functionality and allows it to be registered with Bazaar.
    </td>
  </tr>
 </table>

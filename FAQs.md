@@ -2,16 +2,16 @@
 Here are answers to frequently asked questions about Subutai, the open source project, and the platform.
 
 ## General Questions
-_[What is Subutai PeerOS?](#What-is-Subutai-PeerOS)_   
-_[Does Subutai have anything to do with cloud storage such as iCloud or Google Cloud?](#Does-Subutai-have-anything-to-do-with-cloud-storage)_   
-_[Is Subutai only for individual home users? Do you have an enterprise edition for businesses?](#Is-Subutai-only-for-individual-home-users)_   
-_[Can Subutai be used as part of a larger system such as OpenStack?](#Can-Subutai-be-used-as-part-of-a-larger-system)_    
-_[How does Subutai protect me from cyberattacks or viruses?](#How-does-Subutai-protect-me)_     
-_[How is Subutai different from Golem or SONM?](#How-is-Subutai-different-from-Golem-or-SONM)_    
-_[Can I use Subutai on its own? Do I need to use Bazaar?](#Can-I-use-Subutai-on-its-own)_     
-_[Is GoodWill a blockchain based currency, or is it handed out by Bazaar?](#Is-GoodWill-a-blockchain-based-currency)_    
-_[What is KHAN?](#What-is-KHAN)_   
-_[Who is behind Subutai?](#Who-is-behind-Subutai)_
+* _[What is Subutai PeerOS?](#What-is-Subutai-PeerOS)_   
+* _[Does Subutai have anything to do with cloud storage such as iCloud or Google Cloud?](#Does-Subutai-have-anything-to-do-with-cloud-storage)_   
+* _[Is Subutai only for individual home users? Do you have an enterprise edition for businesses?](#Is-Subutai-only-for-individual-home-users)_   
+* _[Can Subutai be used as part of a larger system such as OpenStack?](#Can-Subutai-be-used-as-part-of-a-larger-system)_    
+* _[How does Subutai protect me from cyberattacks or viruses?](#How-does-Subutai-protect-me)_     
+* _[How is Subutai different from Golem or SONM?](#How-is-Subutai-different-from-Golem-or-SONM)_    
+* _[Can I use Subutai on its own? Do I need to use Bazaar?](#Can-I-use-Subutai-on-its-own)_     
+* _[Is GoodWill a blockchain based currency, or is it handed out by Bazaar?](#Is-GoodWill-a-blockchain-based-currency)_    
+* _[What is KHAN?](#What-is-KHAN)_   
+* _[Who is behind Subutai?](#Who-is-behind-Subutai)_
 
 
 #### <a name="What-is-Subutai-PeerOS"></a> _What is Subutai PeerOS?_
@@ -69,23 +69,23 @@ To better know our leaders and advisors, click [here](https://optdyn.com/about).
 ## Technical Questions
 
 #### PeerOS and Console
-_[How do I update a peer?](#How-do-I-update-a-peer)_    
-_[How to export Karaf Logs from the Subutai Console?](#How-to-export-Karaf-Logs)_    
+* _[How do I update a peer?](#How-do-I-update-a-peer)_    
+* _[How to export Karaf Logs from the Subutai Console?](#How-to-export-Karaf-Logs)_    
 
 #### Bazaar
-_[If I want to write an application that runs on Subutai, am I going to need more GoodWill?](#If-I-want-to-write-an-application)_    
-_[The template is something you can make a container out of when building an environment, correct?](#The-template-is-something)_    
-_[I got error “Proxy required but not found" when trying to create a new port under Container Port Mapping, to access my environment. What do I do?](#I-got-error-Proxy-required-but-not-found)_   
-_[Is a template the same thing as a "product" as listed on the Hub? And, are those the same things that are available in the "Bazaar"?](#Is-a-template-the-same-thing-as-a-product)_   
-_[Is the "Dynamic Match" tab inside an environment a feature that allows you to move your containers around as needed for replication, failover, etc.?](#Is-the-Dynamic-Match-tab)_
-_[Is there any equivalent of a Docker-compose file? a template for multiple containers deployed together?](#Is-there-any-equivalent-of-a-Docker-compose-file)_   
-_[I have some GoodWill, but I can't figure out how to start a container on any peers.](#I-have-some-GoodWill)_
-_[How do I rent a peer?](#How-do-I-rent-a-peer)_    
+* _[If I want to write an application that runs on Subutai, am I going to need more GoodWill?](#If-I-want-to-write-an-application)_    
+* _[The template is something you can make a container out of when building an environment, correct?](#The-template-is-something)_    
+* _[I got error “Proxy required but not found" when trying to create a new port under Container Port Mapping, to access my environment. What do I do?](#I-got-error-Proxy-required-but-not-found)_   
+* _[Is a template the same thing as a "product" as listed on the Hub? And, are those the same things that are available in the "Bazaar"?](#Is-a-template-the-same-thing-as-a-product)_   
+* _[Is the "Dynamic Match" tab inside an environment a feature that allows you to move your containers around as needed for replication, failover, etc.?](#Is-the-Dynamic-Match-tab)_
+* _[Is there any equivalent of a Docker-compose file? a template for multiple containers deployed together?](#Is-there-any-equivalent-of-a-Docker-compose-file)_   
+* _[I have some GoodWill, but I can't figure out how to start a container on any peers.](#I-have-some-GoodWill)_
+* _[How do I rent a peer?](#How-do-I-rent-a-peer)_    
 
 #### Control Center and P2P
-_[I’m not clear about using the Subutai Control Center and Subutai P2P. Do I have to use them both?](#not-clear-about-using-the-Subutai-Control-Center)_   
-_[How do I SSH into containers from the Control Center?](#How-do-I-SSH-into-containers)_   
-_[Does Subutai work on mobile CPU architecture as Raspberry Pi?](#Does-Subutai-work-on-mobile-CPU-architecture)_
+* _[I’m not clear about using the Subutai Control Center and Subutai P2P. Do I have to use them both?](#not-clear-about-using-the-Subutai-Control-Center)_   
+* _[How do I SSH into containers from the Control Center?](#How-do-I-SSH-into-containers)_   
+* _[Does Subutai work on mobile CPU architecture as Raspberry Pi?](#Does-Subutai-work-on-mobile-CPU-architecture)_
 
 #### PeerOS and Console
 

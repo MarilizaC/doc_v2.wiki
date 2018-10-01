@@ -13,10 +13,6 @@ This section contains the instructions for installing and setting up Subutai Pee
 #### [Advanced PeerOS Install](https://github.com/MarilizaC/doc_v2/wiki/Advanced-PeerOS-Install)
 
 #### Manage Peers
-* Access and manage peers through the Subutai Console
-* Manage peers using the Subutai Control Center
-* Register peers with Bazaar
-* Update resource host and other components
 
 ***
 

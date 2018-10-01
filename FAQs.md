@@ -54,21 +54,42 @@ Yes, you can use the Subutai PeerOS independently. Users are free to choose to u
 #### <a name="Is-GoodWill-a-blockchain-based-currency"></a> _Is GoodWill a blockchain based currency, or is it handed out by Bazaar?_
 [GoodWill](https://subutai.io/goodwill.html) is the token currency used in Subutai Bazaar. It is a lightweight digital asset token used in the exchange and purchase of peer resources and other services. It is not blockchain based, and cannot be exchanged for value outside the Subutai platform. 
 
-#### _What is KHAN?_
+#### _<a name="What-is-KHAN"></a>What is KHAN?_
 [KHAN™](https://subutai.io/khan.html) is an Ethereum blockchain-based reserve currency token that is the default and ubiquitous currency across the Subutai Platform. KHAN’s reserve currency used across ISPs is similar to USD across countries; as a utility token (vs. security token), KHAN can be reliably used without restriction worldwide, independently of the Subutai platform.
 
-#### _Who is behind Subutai?_
+#### _<a name="Who-is-behind-Subutai"></a>Who is behind Subutai?_
 Subutai is a product of OptDyn, Inc., a five year old company with a multinational, globally-distributed team. OptDyn leadership includes Open Source trailblazers:
-* Founder and CEO Alex Karasulu (original author of the Apache Directory Server, the foundation of IBM’s Rational Directory Server and Websphere Application Server; founder of Safehaus, whose Open Source low-resource mobile OTP algorithms have been adopted by Google Authenticator; developed software products that power solutions by Atlassian, Cisco, and Polycom); and
-* Founder and Director of Marketing and Media Sally Khudairi (Apache Software Foundation VP Marketing & Publicity; former W3C Head of Communications; launched Creative Commons).
+* Founder and CEO Alex Karasulu    
+Original author of the Apache Directory Server, the foundation of IBM’s Rational Directory Server and Websphere Application Server; founder of Safehaus, whose Open Source low-resource mobile OTP algorithms have been adopted by Google Authenticator; developed software products that power solutions by Atlassian, Cisco, and Polycom; and
+* Founder and Director of Marketing & Media Sally Khudairi    
+Apache Software Foundation VP Marketing & Publicity; former W3C Head of Communications; launched Creative Commons
 
 To better know our leaders and advisors, click [here](https://optdyn.com/about).
 
 ## Technical Questions
 
 #### PeerOS and Console
+_[How do I update a peer?](#How-do-I-update-a-peer)_    
+_[How to export Karaf Logs from the Subutai Console?](#How-to-export-Karaf-Logs)_    
 
-#### _How do I update a peer?_
+#### Bazaar
+_[If I want to write an application that runs on Subutai, am I going to need more GoodWill?](#If-I-want-to-write-an-application)_    
+_[The template is something you can make a container out of when building an environment, correct?](#The-template-is-something)_    
+_[I got error “Proxy required but not found" when trying to create a new port under Container Port Mapping, to access my environment. What do I do?](#I-got-error-Proxy-required-but-not-found)_   
+_[Is a template the same thing as a "product" as listed on the Hub? And, are those the same things that are available in the "Bazaar"?](#Is-a-template-the-same-thing-as-a-product)_   
+_[Is the "Dynamic Match" tab inside an environment a feature that allows you to move your containers around as needed for replication, failover, etc.?](#Is-the-Dynamic-Match-tab)_
+_[Is there any equivalent of a Docker-compose file? a template for multiple containers deployed together?](#Is-there-any-equivalent-of-a-Docker-compose-file)_   
+_[I have some GoodWill, but I can't figure out how to start a container on any peers.](#I-have-some-GoodWill)_
+_[How do I rent a peer?](#How-do-I-rent-a-peer)_    
+
+#### Control Center and P2P
+_[I’m not clear about using the Subutai Control Center and Subutai P2P. Do I have to use them both?](#not-clear-about-using-the-Subutai-Control-Center)_   
+_[How do I SSH into containers from the Control Center?](#How-do-I-SSH-into-containers)_   
+_[Does Subutai work on mobile CPU architecture as Raspberry Pi?](#Does-Subutai-work-on-mobile-CPU-architecture)_
+
+#### PeerOS and Console
+
+#### _<a name="#How-do-I-update-a-peer"></a> How do I update a peer?_
 You can update peers through the following ways:
 
 * From the peer’s Management Console   
@@ -89,45 +110,45 @@ From the Subutai Console, go to System > Advanced > Logs. On the Logs page, clic
 
 #### Bazaar
 
-#### _If I want to write an application that runs on Subutai, am I going to need more GoodWill?_
+#### _<a name="If-I-want-to-write-an-application"></a> If I want to write an application that runs on Subutai, am I going to need more GoodWill?_
 No GoodWill needed in this case. You may write Subutai plugins and applications as much as you want, and then publish them in Bazaar’s Products section. This will enable others to search and use them. In fact, if you want to develop and contribute Blueprints in particular, you might earn GoodWill by publishing them in Bazaar where others can freely use them. To know more about this exciting program, see [Blueprint Hackathon](https://github.com/subutai-blueprints/hackathon/). 
 
-#### _The template is something you can make a container out of when building an environment, correct?_
+#### _<a name="The-template-is-something"></a> The template is something you can make a container out of when building an environment, correct?_
 Yes, we have templates and they can be hierarchical just like Docker images. In fact we can convert Docker images into our templates. So we can use a template when creating a container. We can then change that container and publish it again as a different template. So we can technically make containers using templates and make templates using containers.
 
-#### _Is a template the same thing as a "product" as listed on the Hub? And, are those the same things that are available in the "Bazaar"?_
+#### _<a name="Is-a-template-the-same-thing-as-a-product"></a> Is a template the same thing as a "product" as listed on the Hub? And, are those the same things that are available in the "Bazaar"?_
 “Hub” is the former name of “Bazaar”. A template is one type of product that is offered in Bazaar. Really, the ideas are just coming together and they keep growing. We want people to make GoodWill with anything that benefits others through the apps in Bazaar. So yes, a template, a blueprint, a plugin, or any other artifact that benefits others is a viable product whether free, exchanged with GoodWill, or anything else. We leave it up to the people, those in the ecosystem and within the collaborative consumption economy to decide.
 
-#### _I got error “Proxy required but not found" when trying to create a new port under Container Port Mapping, to access my environment. What do I do?_
+#### _<a name="I-got-error-Proxy-required-but-not-found"></a> I got error “Proxy required but not found" when trying to create a new port under Container Port Mapping, to access my environment. What do I do?_
 This error about proxy says there are no proxy peers available, which can be used as reverse proxy for domain & port mapping that you’ve created. Proxies are needed when your peer is behind a NAT and you want external users from the Internet to access services, like a web server. A server accessible from the open Internet can forward traffic to your peer’s services by tunneling through the P2P protocol. In this case the peer proxies your services. When no such peers are available you cannot expose services from your peer to the open Internet.
 
-#### _Is the "Dynamic Match" tab inside an environment a feature that allows you to move your containers around as needed for replication, failover, etc.?_
+#### _<a name="Is-the-Dynamic-Match-tab"></a> Is the "Dynamic Match" tab inside an environment a feature that allows you to move your containers around as needed for replication, failover, etc.?_
 Sort of. The Dynamic Match tab specifies governance rules for a cloud owner to control which peers are selected to authorize swarming and participating in the environment by contributing resources.
 
 Peers that satisfy these governance rules or criteria are authorized to join the swarm. Then, as load changes, the environment can shift resources based on load and cost.
 
-With the complexity of such criteria and behavior required, this functionality is still under construction and is disabled. The statistics gathered around network tomography need to be improved to do this orchestration optimally. There’s some Big Data infrastructure we have for this, but there’s a lot of work that still needs to be done. 
+With the complexity of such criteria and behavior required, this functionality is still under construction and is disabled. The statistics gathered around network tomography need to be improved to do this orchestration optimally. There’s some Bivg Data infrastructure we have for this, but there’s a lot of work that still needs to be done. 
 
-#### _Is there any equivalent of a Docker-compose file? a template for multiple containers deployed together?_
+#### _<a name="Is-there-any-equivalent-of-a-Docker-compose-file"></a> Is there any equivalent of a Docker-compose file? a template for multiple containers deployed together?_
 Yes there is, and we call that a Blueprint. It can specify the containers to use for an entire stack. It can specify simple clustering requirements too. 
 
-#### _I have some GoodWill, but I can't figure out how to start a container on any peers._
+#### _<a name="I-have-some-GoodWill"></a> I have some GoodWill, but I can't figure out how to start a container on any peers._
 To start a container, you need to create an environment on the peer (whether your own peer or a rented one). To build an environment, select Environments from the Tools menu of Bazaar. When building an environment, you can specify the size, which template to use, and other container configurations. 
 
-#### _How do I rent a peer?_
+#### _<a name="How-do-I-rent-a-peer"></a> How do I rent a peer?_
 First, you have to add the peer to your Favorites list. To do this in Bazaar, from the Tools menu, go to Peers. Select the “Paid” peer of your choice by clicking Add to Favorites.
 
 Second, you need to create an environment on the peer. Building an environment signals the start of your peer usage, specifically, after you have successfully built the environment. To check your rent charges, select Billing from the Account menu or click your Balance at the top right corner of the page. 
 
 #### Control Center and P2P
 
-#### _I’m not clear about using the Subutai Control Center and Subutai P2P. Do I have to use them both?_
+#### _<a name="not-clear-about-using-the-Subutai-Control-Center"></a> I’m not clear about using the Subutai Control Center and Subutai P2P. Do I have to use them both?_
 With the Control Center, you can easily access and manage peers and environments, as well as perform SSH into containers, all from your desktop. To allow your peers to join the swarm and to enable communications via SSH or remote desktop, install the P2P daemon, which is integrated in the Control Center.
 
-#### _How do I SSH into containers from the Control Center?_
+#### _<a name="How-do-I-SSH-into-containers"></a> How do I SSH into containers from the Control Center?_
 Performing an SSH into containers requires an SSH key to the environment. You can assign SSH keys from the SSH-keys management screen of the Control Center. Once you have assigned the keys, you can go to the Environments screen where you can select the container you want to access. Detailed instructions for deploying SSH keys and accessing containers are available in the [Access and Manage Environments]().
 
-#### _Does Subutai work on mobile CPU architecture as Raspberry Pi?_
+#### _<a name="Does-Subutai-work-on-mobile-CPU-architecture"></a> Does Subutai work on mobile CPU architecture as Raspberry Pi?_
 Yes. Future releases will have ARM client and even peer support. To get updated with the latest releases and upcoming features, connect with us at any of our social channels:
 <p align="left">
  * <a href="https://twitter.com/Subutai_KHAN"> Twitter</a>

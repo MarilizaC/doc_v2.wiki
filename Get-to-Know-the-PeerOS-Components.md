@@ -18,25 +18,19 @@ Here are the integrated components behind the Subutai PeerOS:
  <tr>
    <td> P2P Daemon
    </td>
-   <td> We use [Linux containers](https://linuxcontainers.org/lxc/introduction/) as basic building blocks for Subutai environments.
-   </td>
- </tr>
- <tr>
-   <td> P2P Daemon
-   </td>
-   <td> For intra-environment connectivity between containers, we use our homegrown [P2P Cloud](https://github.com/subutai-io/p2p).
+   <td> For intra-environment connectivity between containers, we use our homegrown <a href="https://github.com/subutai-io/p2p"> P2P Cloud </a>.
    </td>
  </tr>
  <tr>
    <td> Subutai Agent
    </td>
-   <td> We use [Subutai Agent](https://github.com/subutai-io/agent) on each resource host to expose its resources to the Console and Bazaar.
+   <td> We use <a href="https://github.com/subutai-io/agent"> Subutai Agent </a> on each resource host to expose its resources to the Console and Bazaar.
    </td>
  </tr>
  <tr>
    <td> Management Console
    </td>
-   <td> The [Subutai Management Console] (link -- How to use Subutai Console) application exposes peer functionality and allows it to be registered with Bazaar.
+   <td> The <a href=""> Subutai Management Console (link -- How to use Subutai Console) </a> application exposes peer functionality and allows it to be registered with Bazaar.
    </td>
  </tr>
 </table>

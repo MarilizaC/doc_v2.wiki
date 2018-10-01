@@ -38,8 +38,7 @@
  * [Get to Know the PeerOS Components](https://github.com/MarilizaC/doc_v2/wiki/Get-to-Know-the-PeerOS-Components) 
  * [Quick PeerOS Install](https://github.com/MarilizaC/doc_v2/wiki/Quick-PeerOS-Install)
  * [Advanced PeerOS Install](https://github.com/MarilizaC/doc_v2/wiki/Advanced-PeerOS-Install)
- * [Basic setup using Vagrant with other supported hypervisors](https://github.com/MarilizaC/doc_v2/wiki/Basic-setup-using-Vagrant-with-other-supported-hypervisors)
- * [Basic setup using Vagrant with VirtualBox](https://github.com/MarilizaC/doc_v2/wiki/Basic-setup-using-Vagrant-with-VirtualBox)
+ * Manage Peers
 </details>
 
 <details>

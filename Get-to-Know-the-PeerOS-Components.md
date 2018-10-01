@@ -12,7 +12,7 @@ Here are the integrated components behind the Subutai PeerOS:
  <tr>
    <td> LXC (Linux Containers)
    </td>
-   <td> We use <a href="https://linuxcontainers.org/lxc/introduction/"> Linux containers as basic building blocks for Subutai environments. </a>
+   <td> We use <a href="https://linuxcontainers.org/lxc/introduction/"> Linux containers </a> as basic building blocks for Subutai environments. 
    </td>
  </tr>
  <tr>

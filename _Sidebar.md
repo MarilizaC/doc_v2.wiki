@@ -38,7 +38,7 @@
  * [Get to Know the PeerOS Components](https://github.com/MarilizaC/doc_v2/wiki/Get-to-Know-the-PeerOS-Components) 
  * [Quick PeerOS Install](https://github.com/MarilizaC/doc_v2/wiki/Quick-PeerOS-Install)
  * [Advanced PeerOS Install](https://github.com/MarilizaC/doc_v2/wiki/Advanced-PeerOS-Install)
- * Manage Peers
+ * [Manage Peers](https://github.com/MarilizaC/doc_v2/wiki/Manage-Peers)
 </details>
 
 <details>

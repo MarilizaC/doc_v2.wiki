@@ -9,6 +9,8 @@
 * Using Bazaar
 * Using the Blockchain Router
 
+***
+
 ## <a name="Getting-Started-with-Subutai"></a> Getting Started with Subutai 
 There are different ways to get started using Subutai, whether you want to set up peers and rent your compute resources or you want to look for available resources to rent.
 

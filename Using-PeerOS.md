@@ -6,7 +6,7 @@ This section contains the instructions for installing and setting up Subutai Pee
 
 #### [Get to Know the PeerOS Components](https://github.com/MarilizaC/doc_v2/wiki/Get-to-Know-the-PeerOS-Components)
 
-#### Quick PeerOS Install
+#### [Quick PeerOS Install](https://github.com/MarilizaC/doc_v2/wiki/Quick-PeerOS-Install)
 * Basic setup using Vagrant with VirtualBox
 * Basic setup using Vagrant with other supported hypervisors 
 

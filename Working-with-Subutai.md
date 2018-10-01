@@ -1,6 +1,6 @@
 # Working with Subutai
 * [Getting Started with Subutai](#Getting-Started-with-Subutai)
-* Using PeerOS
+* [Using PeerOS](https://github.com/MarilizaC/doc_v2/wiki/Using-PeerOS)
   * Subutai PeerOS: An Overview 
   * Get to Know the PeerOS Components
   * Quick PeerOS Install

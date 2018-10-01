@@ -12,7 +12,7 @@ This section contains the instructions for installing and setting up Subutai Pee
 
 #### [Advanced PeerOS Install](https://github.com/MarilizaC/doc_v2/wiki/Advanced-PeerOS-Install)
 
-#### Manage Peers
+#### [Manage Peers](https://github.com/MarilizaC/doc_v2/wiki/Manage-Peers)
 
 ***
 

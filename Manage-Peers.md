@@ -1,7 +1,7 @@
 ### Manage Peers
 Once you have installed PeerOS and created peers, you can access them through a CLI terminal, the Management Console, or Control Center. With secure access to your peers, you can perform the following tasks:
 
-* [Access and manage peers through the Subutai Console](#Access-and-manage-peers)
+* [Access and manage peers through the Management Console](#Access-and-manage-peers)
 * [Manage peers using the Subutai Control Center](#Manage-peers-using-Control-Center)
 * [Register peers with Bazaar](#Register-peers-with-Bazaar)
 * [Update resource hosts and other components](#Update-resource-hosts)
@@ -15,7 +15,7 @@ Here are some peer admin tasks that you can perform on the Management Console:
 * Create and monitor environments and containers on your peers
 * Modify resource host parameters
 
-For instructions on how to perform these tasks, see [Using the Subutai Console](#Manage-peers-using-Control-Center)
+For instructions on how to perform these tasks, see [Using the Management Console](#Manage-peers-using-Control-Center)
 
 #### <a name="Manage-peers-using-Control-Center"></a> Manage peers using the Subutai Control Center 
 Compared with the Subutai Console, the Control Center application provides you with tools that you can install and access from your desktop. You can create and manage peers, as well as maintain environments and their containers. Get more information about the Control Center [here](link). 

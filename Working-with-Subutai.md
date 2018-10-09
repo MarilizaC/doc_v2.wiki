@@ -24,7 +24,7 @@ Peer owners or administrators can get started through these methods:
 * Those who need a user interface can create peers using the Control Center desktop application. You need a Bazaar account, which is used to log in to the Control Center. Get more information and instructions [here]().
 
 **⤿ Use a Subutai Blueprint**   
-Use enhanced templates that we call “Blueprints” to create cloud environments and install applications at the same time. Using blueprints is a quick way of deploying applications in a cloud environment, on a peer that you own or rent from another user. Check our growing collection of Blueprints: file hosting (Nextcloud); CMS (WordPress, Grav); smart contract development (Blockchain in a Box); gaming (Minecraft Server), and lots more. [Install a blueprint]().
+Use enhanced templates that we call “Blueprints” to create cloud environments and install applications at the same time. Using blueprints is a quick way of deploying applications within a cloud environment, on a peer that you own or rent from another user. Check our growing collection of Blueprints: file hosting (Nextcloud); CMS (WordPress, Grav); smart contract development (Blockchain in a Box); gaming (Minecraft Server), and lots more. [Install a blueprint]().
 
 **⤿ Install the software components**  
 Peer owners, managers, and administrators can start using the software components built to easily access and manage peers, environments, and containers.

@@ -46,18 +46,18 @@ Here you can find the instructions and guidelines on installing, running, and ma
       <br>Facilitates working with peers by handling PGP key generation and management of PGP-based authentication and 
       encryption. Learn more. 
       </td>
-      <td><b>Control Center</b>
-      <br>Convenient desktop application for setting up peers, components, and environments, with seamless Bazaar and P2P 
-      Daemon integration. Learn more. 
-      </td> 
+      <td><b>Management Console</b>
+      <br>The online application for peer administration, with additional functionality for peer registration and creation 
+      of cloud environments. Learn more.
+      </td>
      <tr valign="top">
       <td width="50%"><b>P2P Daemon</b>
       <br>Program that runs in the background to handle intra-environment  connectivity and communication between 
       containers, primarily enabling peers to join the swarm. Learn more.
       </td>
-      <td><b>Management Console</b>
-      <br>The online application for peer administration, with additional functionality for peer registration and creation 
-      of cloud environments. Learn more.
-      </td>
+      <td><b>Control Center</b>
+      <br>Convenient desktop application for setting up peers, components, and environments, with seamless Bazaar and P2P 
+      Daemon integration. Learn more. 
+      </td> 
      </tr>
     </table>

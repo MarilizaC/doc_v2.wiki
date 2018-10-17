@@ -2,17 +2,13 @@
 
 This section contains the instructions for installing and setting up Subutai PeerOS. As beginners or advanced users, you can learn how to create and run your own peers.
 
-#### [The Subutai PeerOS: An Overview](#The-Subutai-PeerOS)
-
-#### [Get to Know the PeerOS Components](https://github.com/MarilizaC/doc_v2/wiki/Get-to-Know-the-PeerOS-Components)
-
-#### [Quick PeerOS Install](https://github.com/MarilizaC/doc_v2/wiki/Quick-PeerOS-Install)
-* [Basic setup using Vagrant with VirtualBox](https://github.com/MarilizaC/doc_v2/wiki/Basic-setup-using-Vagrant-with-VirtualBox)
-* [Basic setup using Vagrant with other supported hypervisors](https://github.com/MarilizaC/doc_v2/wiki/Basic-setup-using-Vagrant-with-other-supported-hypervisors) 
-
-#### [Advanced PeerOS Install](https://github.com/MarilizaC/doc_v2/wiki/Advanced-PeerOS-Install)
-
-#### [Manage Peers](https://github.com/MarilizaC/doc_v2/wiki/Manage-Peers)
+* **[The Subutai PeerOS: An Overview](#The-Subutai-PeerOS)**
+* **[Get to Know the PeerOS Components](https://github.com/MarilizaC/doc_v2/wiki/Get-to-Know-the-PeerOS-Components)**
+* **[Quick PeerOS Install](https://github.com/MarilizaC/doc_v2/wiki/Quick-PeerOS-Install)**
+  * [Basic setup using Vagrant with VirtualBox](https://github.com/MarilizaC/doc_v2/wiki/Basic-setup-using-Vagrant-with-VirtualBox)
+  * [Basic setup using Vagrant with other supported hypervisors](https://github.com/MarilizaC/doc_v2/wiki/Basic-setup-using-Vagrant-with-other-supported-hypervisors) 
+* **[Advanced PeerOS Install](https://github.com/MarilizaC/doc_v2/wiki/Advanced-PeerOS-Install)**
+* **[Manage Peers](https://github.com/MarilizaC/doc_v2/wiki/Manage-Peers)**
 
 ***
 

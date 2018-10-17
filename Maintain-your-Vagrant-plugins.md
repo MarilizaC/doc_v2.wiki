@@ -55,8 +55,10 @@ When updating Vagrant boxes, make sure that you specify the provider in the comm
 
     Command: ["startvm", "a5d219ac-d6fd-4ab9-bc8e-000dd612fdae", "--type", "headless"]
 
-    Stderr: VBoxManage.exe: error: VT-x is disabled in the BIOS for all CPU modes (VERR_VMX_MSR_ALL_VMX_DISABLED)
-    VBoxManage.exe: error: Details: code E_FAIL (0x80004005), component ConsoleWrap, interface IConsole
+    Stderr: VBoxManage.exe: error: VT-x is disabled in the BIOS for all CPU modes 
+    (VERR_VMX_MSR_ALL_VMX_DISABLED)
+    VBoxManage.exe: error: Details: code E_FAIL (0x80004005), component ConsoleWrap, 
+    interface IConsole
 
 * Issue: Trying to create a peer while VT-x is not enabled on the machine.
 * Action: Reboot your machine to launch BIOS, where you can enable VT-x.

@@ -1,10 +1,10 @@
 # Introduction
 ### [About this Subutai Documentation](#About-this-Subutai-Documentation)
-### About the Subutai Open Source Project
+### [About the Subutai Open Source Project]()
   > [Contribute to the Subutai Cloud]()    
   > [Earn GoodWill]()    
   > [Join the Community]()    
-### About the Subutai Platform
+### [About the Subutai Platform]()
   > [Glossary]()    
   > [FAQs]()    
   > [Get Support]()    

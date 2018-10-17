@@ -4,7 +4,7 @@ During peer creation, the modules of the Management software and its Console are
 
 There are several ways to access the Console, all of which open to its Login page.
 
->Screenshot here
+![Console login](https://github.com/MarilizaC/icons/blob/master/Console%20-%20login.png) 
 
 After your initial login to a peer’s Console, you are prompted to replace the password and assign your own.
 
@@ -12,11 +12,11 @@ After your initial login to a peer’s Console, you are prompted to replace the 
 On the address bar of a browser, enter the Console’s IP address and port number. This URL, including default Console credentials, is provided upon peer creation. For more information, see [Access and manage peers through the Management Console](https://github.com/MarilizaC/doc_v2/wiki/Manage-Peers#-access-and-manage-peers-through-the-management-console).
 
 * **From Bazaar**   
-> Important: This option is available only for peers registered with Bazaar and if the Tunnel feature is enabled for the peer. For more information, see [Setting Up Peers in Bazaar]().
+:heavy_exclamation_mark: This option is available only for peers registered with Bazaar and if the Tunnel feature is enabled for the peer. For more information, see [Setting Up Peers in Bazaar]().
 
-From the Tools menu, go to Peers. On the Peers page, select the peer that you want to access to open its details page. On this page, click the Open Subutai Console icon to log in to the Console.
+  From the Tools menu, go to Peers. On the Peers page, select the peer that you want to access to open its details page. On this page, click the Open Subutai Console icon to log in to the Console.
 
-> Tip: If you want to access a shared peer, click My Peers and then go to the Shared peers tab.
+  :bulb: If you want to access a shared peer, click My Peers and then go to the Shared peers tab.
 
 * **From Control Center**    
 From the menu, go to Peers and then select the peer that you want to access. On the Peer page, click **Open Console** to access the Login page.

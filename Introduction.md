@@ -1,13 +1,15 @@
 # Introduction
-* [About this Subutai Documentation](#About-this-Subutai-Documentation)
-* About the Subutai Open Source Project
-  * Contribute to the Subutai Cloud
-  * Earn GoodWill
-  * Join the Community
-* About the Subutai Platform
-  * Glossary
-  * FAQs
-  * Get Support
+### [About this Subutai Documentation](#About-this-Subutai-Documentation)
+### About the Subutai Open Source Project
+  > [Contribute to the Subutai Cloud]()    
+  > [Earn GoodWill]()    
+  > [Join the Community]()    
+### About the Subutai Platform
+  > [Glossary]()    
+  > [FAQs]()    
+  > [Get Support]()    
+
+***
 
 ## <a name="About-this-Subutai-Documentation"></a> About this Subutai Documentation   
 <p align="middle"><i>Welcome! This is the end user documentation for Subutai, <br> the world’s first intelligent P2P cloud computing platform.</i></p>

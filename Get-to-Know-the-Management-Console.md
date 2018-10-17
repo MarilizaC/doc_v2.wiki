@@ -15,5 +15,9 @@ At the top right corner of the main page are the following account tools and det
 * **Bazaar status and tools**
 Additional tools are provided specifically for peers registered with Bazaar. 
 
-Beside the Bazaar logo, you can see the current status of a registered peer: Online or Offline. Click the Bazaar status or logo to display the submenu.
+  Beside the Bazaar logo, you can see the current status of a registered peer: Online or Offline. Click the Bazaar status or logo to display the submenu.
+
+  * **Go to Bazaar** - Redirects you to the Bazaar site.
+  * **Send Heartbeat** - Sends a heartbeat from your peer to Bazaar to verify that your peer is up and running. A confirmation message is displayed to notify you of the successful transmission.
+  * **Register/Unregister** - Opens the Peer Registration form or unregisters the peer from Bazaar.
 

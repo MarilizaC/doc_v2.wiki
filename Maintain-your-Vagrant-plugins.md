@@ -86,7 +86,7 @@ When updating Vagrant boxes, make sure that you specify the provider in the comm
     necessary libraries and/or headers. Check the mkmf.log file for more
     details. You may need configuration options.
     
-* Issue: Installing Vagrant provider on a machine that does not have enough available RAM.    
+* Issue: Using Libvirt without the necessary dependencies.   
 * Action: Before installing, be sure that you have all the build dependencies for the Vagrant Libvirt provider. Review the dependencies required for your Linux distribution [here](https://github.com/vagrant-libvirt/vagrant-libvirt#installation).
 
 :triangular_flag_on_post: **Error:** Could not find a registered machine
@@ -102,6 +102,13 @@ When updating Vagrant boxes, make sure that you specify the provider in the comm
 
 * Issue: The version of the hypervisor is not or no longer supported.
 * Action: Refer the table [here](https://github.com/MarilizaC/doc_v2/wiki/Basic-setup-using-Vagrant-with-other-supported-hypervisors#supported-providers) for the current supported versions of Vagrant providers. 
+
+:triangular_flag_on_post: **Error:** Peer finished to up with the following errors...
+
+    ... This is an internal error and should be reported as a bug to support@hashicorp.com.
+
+* Issue: Cannot bring up peer through VMware due to reported VMware issues.
+* Action: Refer to the known VMware issues and possible workarounds [here](https://www.vagrantup.com/docs/vmware/known-issues.html).
 
 :triangular_flag_on_post: **Error:** The Hyper-V cmdlets for PowerShell are not available 
 

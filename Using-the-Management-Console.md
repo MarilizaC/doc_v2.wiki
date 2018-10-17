@@ -2,11 +2,9 @@
 
 Find out how to use the features of the Management Console, from monitoring to maintenance of peers, environments, and containers. 
 
-#### [The Management Console: An Overview](#The-Management-Console)
-
-#### [How to Access the Management Console](https://github.com/MarilizaC/doc_v2/wiki/How-to-Access-the-Management-Console)
-
-#### [Get to Know the Management Console]()
+* **[The Management Console: An Overview](#The-Management-Console)**
+* **[How to Access the Management Console](https://github.com/MarilizaC/doc_v2/wiki/How-to-Access-the-Management-Console)**
+* **[Get to Know the Management Console]()**
 
 ***
 

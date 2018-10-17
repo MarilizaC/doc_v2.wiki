@@ -2,11 +2,7 @@
 
 During peer creation, the modules of the Management software and its Console are installed and set up. At the end of peer creation, the default Console details are displayed: Console IP address and port number, username, and password. For sample details, see the last section of [Basic setup using Vagrant with VirtualBox](https://github.com/MarilizaC/doc_v2/wiki/Basic-setup-using-Vagrant-with-VirtualBox).
 
-There are several ways to access the Console, all of which open to its Login page.
-
-![Console login](https://github.com/MarilizaC/icons/blob/master/Console%20-%20login.png) 
-
-After your initial login to a peer’s Console, you are prompted to replace the password and assign your own.
+Here are several ways to access the Console:
 
 * **From a browser**   
 On the address bar of a browser, enter the Console’s IP address and port number. This URL, including default Console credentials, is provided upon peer creation. For more information, see [Access and manage peers through the Management Console](https://github.com/MarilizaC/doc_v2/wiki/Manage-Peers#-access-and-manage-peers-through-the-management-console).
@@ -21,3 +17,8 @@ On the address bar of a browser, enter the Console’s IP address and port numbe
 * **From Control Center**    
 From the menu, go to Peers and then select the peer that you want to access. On the Peer page, click **Open Console** to access the Login page.
 	
+Regardless of how you access the Console, you are redirected to its Login page.
+
+![Console login](https://github.com/MarilizaC/icons/blob/master/Console%20-%20login.png) 
+
+After your initial login to a peer’s Console, you are prompted to replace the password and assign your own.

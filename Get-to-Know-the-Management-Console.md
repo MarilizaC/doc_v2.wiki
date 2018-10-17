@@ -21,7 +21,7 @@ At the top right corner of the main page are the following account tools and det
   * **Send Heartbeat** - Sends a heartbeat from your peer to Bazaar to verify that your peer is up and running. A confirmation message is displayed to notify you of the successful transmission.
   * **Register/Unregister** - Opens the Peer Registration form or unregisters the peer from Bazaar.
 
-* **Notifications and logs**
+* **Notifications and logs**    
   The Notification bell with a number indicates the presence of notifications or logs. These notify you of available updates, task status, and change in Console settings or components.
   
   :bulb: If you want to view log details, go to System > Updates.

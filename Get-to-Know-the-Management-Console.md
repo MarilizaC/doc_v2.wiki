@@ -30,6 +30,6 @@ At the top right corner of the main page are the following account tools and det
 
   A few notes about managing notifications:
   * For notifications that provide options or controls, like the image above, you may choose your preferred action as necessary. 
-  * A maximum of ten notifications at a time are displayed in the list. To view the history of logs, go to…
+  * A maximum of ten notifications at a time are displayed in the list.
   * Click **Clear** to remove all notifications displayed in the list.
 

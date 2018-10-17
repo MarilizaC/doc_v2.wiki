@@ -47,7 +47,7 @@ When updating Vagrant boxes, make sure that you specify the provider in the comm
 * Action: To update the Vagrant Subutai plugin, run: 
 `vagrant plugin update vagrant-subutai`
 
-:triangular_flag_on_post: **Error:** VT-x is disabled in the BIOS...
+:triangular_flag_on_post: **Error:** VT-x is disabled in the BIOSfor all CPU modes 
 
     The system cannot find the path specified.
     There was an error while executing `VBoxManage`, a CLI used by Vagrant

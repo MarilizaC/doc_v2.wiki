@@ -53,5 +53,6 @@
 
 #### Using the Software Components
 * Using the E2E Plugin
+* Using the Management Console
 * Using the P2P Daemon
 * Using the Control Center

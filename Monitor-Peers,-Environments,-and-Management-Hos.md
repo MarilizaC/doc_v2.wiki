@@ -20,6 +20,6 @@ Hover over a graph or chart to view actual figures. The following images are fro
 * **CPU** - percentage of usage for system and user
   
 * **Network** - incoming (in) and outgoing (out) data transmission metrics
-* **Memory** - cache and other usage metrics
-* **Disk** - used and total disk space (in GB), with usage per directory
+* **Memory** - cache and other RAM metrics
+* **Disk** - used and total disk space (in GB), with breakdown of usage per directory
 

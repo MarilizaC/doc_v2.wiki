@@ -20,7 +20,7 @@ At the top right corner of the main page are the following account tools and det
 > screenshot 1
 
   * **Go to Bazaar** - Redirects you to the Bazaar site.
-  * **Send Heartbeat** - Sends a heartbeat from your peer to Bazaar to verify that your peer is up and running. A confirmation message is displayed to notify you of the successful transmission.
+  * **Send Heartbeat** - Manually sends a heartbeat from your peer to Bazaar to verify that your peer is up and running. A confirmation message is displayed to notify you of the successful transmission.
   * **Register/Unregister** - Opens the Peer Registration form or unregisters the peer from Bazaar.
 
 * **Notifications and logs**    

@@ -89,7 +89,7 @@ To better know our leaders and advisors, click [here](https://optdyn.com/about).
 
 #### PeerOS and Console
 
-#### _<a name="#How-do-I-update-a-peer"></a> How do I update a peer?_
+#### _<a name="How-do-I-update-a-peer"></a> How do I update a peer?_
 You can update peers through the following ways:
 
 * From the peer’s Management Console   
@@ -105,7 +105,7 @@ From a terminal, you can perform updates for resource hosts, management host, an
    * Update packages inside a peer   
      `apt-get dist-upgrade`
 
-#### _How to export Karaf Logs from the Subutai Console?_
+#### _<a name="How-to-export-Karaf-Logs">How to export Karaf Logs from the Subutai Console?</a>_
 From the Subutai Console, go to System > Advanced > Logs. On the Logs page, click **Export**. 
 
 #### Bazaar

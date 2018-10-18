@@ -1,4 +1,7 @@
 # Introduction
+
+Get an overview of the Subutai project and platform. 
+
 ### [About this Subutai Documentation](#About-this-Subutai-Documentation)
 ### [About the Subutai Open Source Project]()
   > [Contribute to the Subutai Cloud]()    
@@ -24,7 +27,7 @@ Here you can find the instructions and guidelines on installing, running, and ma
   
   <table> 
   <tr align="center" valign="top">
-    <td><b>Using PeerOS</b> 
+    <td><a href="https://github.com/MarilizaC/doc_v2/wiki/Using-PeerOS"><b>Using PeerOS</b></a> 
      <p><br><img src="https://github.com/MarilizaC/doc-files/blob/master/icon_peerOS.png"></img> </p>
      Open source, container-based peer-to-peer (P2P) cloud and Internet of Things (IoT) software
     </td>

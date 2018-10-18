@@ -19,10 +19,10 @@ Get an overview of the Subutai project and platform.
 
 Here you can find the instructions and guidelines on installing, running, and making the best possible use of the Subutai products and components.
 
-- **Getting Started with Subutai**  
+- **[Getting Started with Subutai](https://github.com/MarilizaC/doc_v2/wiki/Working-with-Subutai#getting-started-with-subutai)**  
   Your quick guide to setting up the Subutai products and components.
 
-- **Working with Subutai**  
+- **[Working with Subutai](https://github.com/MarilizaC/doc_v2/wiki/Working-with-Subutai#working-with-subutai)**  
   Learn about the products and how to use their features.
   
   <table> 
@@ -42,7 +42,7 @@ Here you can find the instructions and guidelines on installing, running, and ma
   </tr>
   </table>
 
-- **Using the Subutai Components**  
+- **[Using the Software Components](https://github.com/MarilizaC/doc_v2/wiki/Using-the-Software-Components)**  
  Aside from the products, learn about the software components that enable easy integration, management, and access to Subutai’s features. 
 
     <table> 

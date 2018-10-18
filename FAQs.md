@@ -143,7 +143,7 @@ Second, you need to create an environment on the peer. Building an environment s
 #### Control Center and P2P
 
 #### _<a name="not-clear-about-using-the-Subutai-Control-Center"></a> I’m not clear about using the Subutai Control Center and Subutai P2P. Do I have to use them both?_
-With the Control Center, you can easily access and manage peers and environments, as well as perform SSH into containers, all from your desktop. To allow your peers to join the swarm and to enable communications via SSH or remote desktop, install the P2P daemon, which is integrated in the Control Center.
+With the Control Center, you can easily access and manage peers and environments, as well as perform SSH into containers, all from your desktop. If you want your peers to join the swarm and to enable communications via SSH or remote desktop, install the P2P daemon, which you can do within the Control Center.
 
 #### _<a name="How-do-I-SSH-into-containers"></a> How do I SSH into containers from the Control Center?_
 Performing an SSH into containers requires an SSH key to the environment. You can assign SSH keys from the SSH-keys management screen of the Control Center. Once you have assigned the keys, you can go to the Environments screen where you can select the container you want to access. Detailed instructions for deploying SSH keys and accessing containers are available in the [Access and Manage Environments]().

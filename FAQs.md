@@ -1,5 +1,5 @@
 ## FAQs
-Here are answers to frequently asked questions about Subutai, the open source project, and the platform.
+Here are answers to frequently asked questions about Subutai, the open source project and the platform.
 
 ## General Questions
 * _[What is Subutai PeerOS?](#What-is-Subutai-PeerOS)_   

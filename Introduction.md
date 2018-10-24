@@ -48,7 +48,7 @@ Here you can find the instructions and guidelines on installing, running, and ma
     <table> 
      <tr valign="top">
       <td width="50%"><b>E2E Plugin</b>
-      <br>Facilitates working with peers by handling PGP key generation, plus PGP-based encryption and authentication. Learn more. 
+      <br>Facilitates working with peers by handling PGP key generation, including PGP-based encryption and authentication. Learn more. 
       </td>
       <td><b>Management Console</b>
       <br>The online application for peer administration and creation of private cloud environments, with easy integration with Bazaar to make peers available to other users. <a href="https://github.com/MarilizaC/doc_v2/wiki/Using-the-Management-Console">Learn more.</a>

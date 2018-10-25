@@ -1,6 +1,6 @@
 # Introduction
 
-Get an overview of the Subutai project and platform. 
+<Get an overview of the Subutai project and platform.> 
 
 > ### [About this Subutai Documentation](#About-this-Subutai-Documentation)
 > ### [About the Subutai Open Source Project]()

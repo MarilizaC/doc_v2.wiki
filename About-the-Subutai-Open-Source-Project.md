@@ -1,7 +1,7 @@
 ## About the Subutai Open Source Project
-In 2013, OptDyn was founded to start the Subutai open source project, which aimed at creating a peer-to-peer (P2P) cloud and fog computing platform called Subutai. What followed were software and hardware products built to improve and enhance the Subutai ecosystem. For more information about our project, see (<https://docs.subutai.io/About.html#subutai-the-open-source-project>)
+In 2013, OptDyn was founded to start the Subutai open source project, which aimed at creating a peer-to-peer (P2P) cloud and fog computing platform called Subutai. What followed were software and hardware products built to improve and enhance the Subutai ecosystem. For more information about our project, refer to [Subutai, the Open Source Project](https://docs.subutai.io/About.html#subutai-the-open-source-project).
 
-<Timeline graph here>
+![Project timeline](https://github.com/MarilizaC/icons/blob/master/subutai_timeline.png)
 
 The Subutai software and Subutai Router hardware are both 100% free and open, both being licensed under the business friendly Apache Software License v2.0.
 
@@ -34,11 +34,13 @@ For developers, a Blueprint is a simple JSON based templating format. Use bluepr
 **Get involved.** Developers and engineers are welcome to contribute! We need Ethereum blockchain and Solidity savvy engineers, P2P researchers to help us experiment and optimize DHT and Gossip protocols. We need C/C++, Java, Javascript, Golang programmers. If you want to get involved as a developer, first *[give Subutai a try](https://subutai.io/getting-started.html)* as a user. Then, take a look at our list of *[GitHub projects](https://github.com/subutai-io/)* to get an idea of which area you could focus on. Come onto our *[Slack channel](https://slack.subutai.io)* and let us know if you need help diving in. We’re here and waiting for you! Register on the *[Subutai Bazaar](https://bazaar.subutai.io/login)*, and we’ll give you some GoodWill to trade cloud resources with others on the system.
 
 ### <a name="Earn-GoodWill"></a> Earn GoodWill
-Take a look at this diagram for an overview of the various ways of earning GoodWill. 
+The diagram below illustrates the various ways of earning GoodWill.
 
 <img src="https://github.com/MarilizaC/icons/blob/master/earning%20goodwill-01.jpg" width="600" />   
  
-   * Set up a peer to sell idle resources for GoodWill
+Earn GoodWill from other users by selling or renting your idle compute resources.    
+
+Earn GoodWill from or through a bank when you: 
    * Mine for GoodWill
    * Collect GoodWill for rewards and bounties
    * Exchange KHAN for GoodWill

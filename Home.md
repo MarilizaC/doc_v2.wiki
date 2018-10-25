@@ -1,3 +1,4 @@
+New page
 <div align="center">
 <h1>Welcome to the Subutai Doc Wiki!
 

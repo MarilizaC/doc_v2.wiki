@@ -51,7 +51,7 @@
  </summary>
 </details>
 
-#### [Using the Software Components](https://github.com/MarilizaC/doc_v2/wiki/Using-the-Software-Components)
+#### [Using the Companion Software](https://github.com/MarilizaC/doc_v2/wiki/Using-the-Software-Components)
 * Using the E2E Plugin
 * [Using the Management Console](https://github.com/MarilizaC/doc_v2/wiki/Using-the-Management-Console)
 * Using the P2P Daemon

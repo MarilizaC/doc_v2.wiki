@@ -42,7 +42,7 @@
 </details>
 
 <details>
- <summary> Using Bazaar
+ <summary> [Using Bazaar]()
  </summary>
 </details>
 

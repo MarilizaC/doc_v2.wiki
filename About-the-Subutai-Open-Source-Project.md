@@ -3,7 +3,8 @@ In 2013, OptDyn was founded to start the Subutai open source project, which aime
 
 ![Project timeline](https://github.com/MarilizaC/icons/blob/master/subutai_timeline.png)
 
-The Subutai software and Subutai Router hardware are both 100% free and open, both being licensed under the business friendly Apache Software License v2.0.
+The Subutai Software and the Subutai Router Hardware are both 100% free and open. Subutai Software is licensed under the business friendly Apache Software License v2.0. The Subutai Router (including the Blockchain Router) is released under the
+GPL-3.0 license.
 
 Find out the various ways of getting involved with the project:
 * [Contribute to the Subutai Cloud](#Contribute-To-Subutai-Cloud)
